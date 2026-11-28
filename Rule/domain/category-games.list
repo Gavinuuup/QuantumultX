@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-games.list
 # Policy: category-games
-# Total: 1066
+# Total: 1067
 
 HOST-SUFFIX,100classicbooks.com,category-games
 HOST-SUFFIX,17173.com,category-games
@@ -292,6 +292,7 @@ HOST-SUFFIX,fabricmc.net,category-games
 HOST-SUFFIX,faceit-cdn.net,category-games
 HOST-SUFFIX,faceit.com,category-games
 HOST-SUFFIX,fanatical.com,category-games
+HOST-SUFFIX,fce.gg,category-games
 HOST-SUFFIX,feihuo.com,category-games
 HOST-SUFFIX,ficgs.com,category-games
 HOST-SUFFIX,fifastreet.com,category-games

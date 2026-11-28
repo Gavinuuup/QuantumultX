@@ -1,7 +1,12 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/ip/AI.list
 # Policy: AI
-# Total: 3
+# Total: 8
 
-IP-CIDR,160.79.104.0/21,AI
+IP-CIDR,104.18.6.192/32,AI
+IP-CIDR,104.18.7.192/32,AI
+IP-CIDR,160.79.104.0/23,AI
+IP-CIDR,24.199.123.28/32,AI
+IP-CIDR,64.23.132.171/32,AI
 IP6-CIDR,2604:f20::/32,AI
 IP6-CIDR,2607:6bc0::/32,AI
+IP6-CIDR,2607:6bc0::/48,AI

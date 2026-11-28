@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/Proxy.list
 # Policy: Proxy
-# Total: 27256
+# Total: 27261
 
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,01.org,Proxy
@@ -1095,6 +1095,7 @@ HOST-SUFFIX,ai7995.site,Proxy
 HOST-SUFFIX,ai91porn.cc,Proxy
 HOST-SUFFIX,aiaa.org,Proxy
 HOST-SUFFIX,aiasahi.jp,Proxy
+HOST-SUFFIX,aicu.cc,Proxy
 HOST-SUFFIX,aidc.com.tw,Proxy
 HOST-SUFFIX,aihub.top,Proxy
 HOST-SUFFIX,aimei133.com,Proxy
@@ -2548,6 +2549,7 @@ HOST-SUFFIX,auntymaza.com,Proxy
 HOST-SUFFIX,auricularemonsterbeats.com,Proxy
 HOST-SUFFIX,auricularesbeatsbaratosshop.com,Proxy
 HOST-SUFFIX,auricularesbeatsmarkt.com,Proxy
+HOST-SUFFIX,aurora-customization-usw2.lithium.com,Proxy
 HOST-SUFFIX,auroraoss.com,Proxy
 HOST-SUFFIX,ausbeatsbydrdre.com,Proxy
 HOST-SUFFIX,auth0.com,Proxy
@@ -6422,6 +6424,7 @@ HOST-SUFFIX,dandanplay.com,Proxy
 HOST-SUFFIX,dandanplay.net,Proxy
 HOST-SUFFIX,dandanzan.cc,Proxy
 HOST-SUFFIX,danke4china.net,Proxy
+HOST-SUFFIX,danmakus.com,Proxy
 HOST-SUFFIX,danmarkbeatsbydrdre.com,Proxy
 HOST-SUFFIX,danskpornofilm.com,Proxy
 HOST-SUFFIX,dansmovies.com,Proxy
@@ -8938,6 +8941,7 @@ HOST-SUFFIX,fc2cn.com,Proxy
 HOST-SUFFIX,fc2ppv.tv,Proxy
 HOST-SUFFIX,fcacebook.com,Proxy
 HOST-SUFFIX,fcaebook.com,Proxy
+HOST-SUFFIX,fce.gg,Proxy
 HOST-SUFFIX,fcebook.com,Proxy
 HOST-SUFFIX,fcebookk.com,Proxy
 HOST-SUFFIX,fcfacebook.com,Proxy
@@ -21706,6 +21710,7 @@ HOST-SUFFIX,soyjak.party,Proxy
 HOST-SUFFIX,soyjak.st,Proxy
 HOST-SUFFIX,sp.cool,Proxy
 HOST-SUFFIX,spacebattles.com,Proxy
+HOST-SUFFIX,spacedesk.net,Proxy
 HOST-SUFFIX,spaceexplored.com,Proxy
 HOST-SUFFIX,spaceforce.mil,Proxy
 HOST-SUFFIX,spacely.com.au,Proxy
