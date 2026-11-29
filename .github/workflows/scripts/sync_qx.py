@@ -120,7 +120,8 @@ SOURCES = [
 ]
 
 # 按需为指定策略的 IP 规则默认附加 no-resolve
-NO_RESOLVE_IP_POLICIES = {"cn", "private"}
+# NO_RESOLVE_IP_POLICIES = {"cn", "private"}
+NO_RESOLVE_IP_POLICIES = {}
 
 DOMAIN_TYPE_MAP = {
     "DOMAIN": "HOST",
