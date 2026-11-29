@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/Streaming-cn.list
 # Policy: Streaming-cn
-# Total: 185
+# Total: 190
 
 HOST-SUFFIX,1080zyku.com,Streaming-cn
 HOST-SUFFIX,155api.com,Streaming-cn
@@ -13,6 +13,7 @@ HOST-SUFFIX,56dm.cc,Streaming-cn
 HOST-SUFFIX,647bc185.szrtcpa.com,Streaming-cn
 HOST-SUFFIX,934evf.com,Streaming-cn
 HOST-SUFFIX,aihmong.com,Streaming-cn
+HOST-SUFFIX,aipanso.com,Streaming-cn
 HOST-SUFFIX,anime.girigirilove.com,Streaming-cn
 HOST-SUFFIX,api.9cec79d.com,Streaming-cn
 HOST-SUFFIX,api.apilyzy.com,Streaming-cn
@@ -81,8 +82,12 @@ HOST-SUFFIX,imgwolong.com,Streaming-cn
 HOST-SUFFIX,in1eab44tnda.com,Streaming-cn
 HOST-SUFFIX,iptv.21dumbnas.top,Streaming-cn
 HOST-SUFFIX,iqyi.xiaohuangrentv.com,Streaming-cn
+HOST-SUFFIX,jimaoys99.com,Streaming-cn
 HOST-SUFFIX,jinyingzy.com,Streaming-cn
 HOST-SUFFIX,jszyapi.com,Streaming-cn
+HOST-SUFFIX,jugaoqing.com,Streaming-cn
+HOST-SUFFIX,jumianfei.com,Streaming-cn
+HOST-SUFFIX,juyongjiu.com,Streaming-cn
 HOST-SUFFIX,lbys.app,Streaming-cn
 HOST-SUFFIX,leijing.xyz,Streaming-cn
 HOST-SUFFIX,lejiazm.com,Streaming-cn

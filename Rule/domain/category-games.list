@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-games.list
 # Policy: category-games
-# Total: 1067
+# Total: 1068
 
 HOST-SUFFIX,100classicbooks.com,category-games
 HOST-SUFFIX,17173.com,category-games
@@ -781,6 +781,7 @@ HOST-SUFFIX,sl916.com,category-games
 HOST-SUFFIX,sledgehammergames.com,category-games
 HOST-SUFFIX,snk-corp.co.jp,category-games
 HOST-SUFFIX,snk-corp.info,category-games
+HOST-SUFFIX,snkesports.com,category-games
 HOST-SUFFIX,snkplaymore.info,category-games
 HOST-SUFFIX,solidstate.com,category-games
 HOST-SUFFIX,sonyentertainmentnetwork.com,category-games
