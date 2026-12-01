@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/Proxy.list
 # Policy: Proxy
-# Total: 27261
+# Total: 27262
 
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,01.org,Proxy
@@ -21484,6 +21484,7 @@ HOST-SUFFIX,sni1dcb6gl.wpc.edgecastcdn.net,Proxy
 HOST-SUFFIX,snjulebu.com,Proxy
 HOST-SUFFIX,snk-corp.co.jp,Proxy
 HOST-SUFFIX,snk-corp.info,Proxy
+HOST-SUFFIX,snkesports.com,Proxy
 HOST-SUFFIX,snkplaymore.info,Proxy
 HOST-SUFFIX,snmc.io,Proxy
 HOST-SUFFIX,snow.me,Proxy

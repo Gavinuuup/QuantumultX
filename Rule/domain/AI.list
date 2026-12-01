@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/AI.list
 # Policy: AI
-# Total: 301
+# Total: 302
 
 HOST-SUFFIX,agentclientprotocol.com,AI
 HOST-SUFFIX,ai.com,AI
@@ -151,6 +151,7 @@ HOST-SUFFIX,gemini.google.com,AI
 HOST-SUFFIX,gemini.gstatic.com,AI
 HOST-SUFFIX,geminiweb-pa.clients.google.com,AI
 HOST-SUFFIX,geminiweb-pa.clients6.google.com,AI
+HOST-SUFFIX,gemma.ai,AI
 HOST-SUFFIX,generativeai.google,AI
 HOST-SUFFIX,generativelanguage.googleapis.com,AI
 HOST-SUFFIX,githubcopilot.com,AI
