@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/apple.list
 # Policy: apple
-# Total: 1665
+# Total: 1670
 
 HOST-SUFFIX,100beatscheap.com,apple
 HOST-SUFFIX,12diasdepresentesdeitunes.com,apple
@@ -118,6 +118,7 @@ HOST-SUFFIX,apple-store.cn,apple
 HOST-SUFFIX,apple-store.net,apple
 HOST-SUFFIX,apple-store.wang,apple
 HOST-SUFFIX,apple-studies.com,apple
+HOST-SUFFIX,apple-support.akadns.net,apple
 HOST-SUFFIX,apple-tv-plus-press.apple.com,apple
 HOST-SUFFIX,apple-usa.net,apple
 HOST-SUFFIX,apple-watch.com.ru,apple
@@ -150,6 +151,7 @@ HOST-SUFFIX,apple.com.cn,apple
 HOST-SUFFIX,apple.com.co,apple
 HOST-SUFFIX,apple.com.de,apple
 HOST-SUFFIX,apple.com.do,apple
+HOST-SUFFIX,apple.com.edgekey.net,apple
 HOST-SUFFIX,apple.com.gr,apple
 HOST-SUFFIX,apple.com.gy,apple
 HOST-SUFFIX,apple.com.jm,apple
@@ -760,6 +762,7 @@ HOST-SUFFIX,casquemonsterbeatsbydre2013.com,apple
 HOST-SUFFIX,casquesbeatsaudio.com,apple
 HOST-SUFFIX,catalina.hk,apple
 HOST-SUFFIX,cdn-apple.com,apple
+HOST-SUFFIX,cdn-apple.com.akadns.net,apple
 HOST-SUFFIX,cdn-cn.apple-mapkit.com,apple
 HOST-SUFFIX,cdn-cn1.apple-mapkit.com,apple
 HOST-SUFFIX,cdn-cn2.apple-mapkit.com,apple
@@ -844,7 +847,6 @@ HOST-SUFFIX,clientflow.apple.com.akadns.net,apple
 HOST-SUFFIX,cma.itunes.apple.com,apple
 HOST-SUFFIX,cn-smp-paymentservices.apple.com,apple
 HOST-SUFFIX,communities.apple.com,apple
-HOST-SUFFIX,configuration-lb.ls-apple.com.akadns.net,apple
 HOST-SUFFIX,configuration.apple.com,apple
 HOST-SUFFIX,configuration.apple.com.akadns.net,apple
 HOST-SUFFIX,configuration.ls.apple.com,apple
@@ -1055,7 +1057,9 @@ HOST-SUFFIX,icloud-isupport.com,apple
 HOST-SUFFIX,icloud-sandbox.com,apple
 HOST-SUFFIX,icloud.ch,apple
 HOST-SUFFIX,icloud.com,apple
+HOST-SUFFIX,icloud.com.akadns.net,apple
 HOST-SUFFIX,icloud.com.cn,apple
+HOST-SUFFIX,icloud.com.edgekey.net,apple
 HOST-SUFFIX,icloud.de,apple
 HOST-SUFFIX,icloud.ee,apple
 HOST-SUFFIX,icloud.fi,apple
@@ -1317,6 +1321,7 @@ HOST-SUFFIX,livephotos.tv,apple
 HOST-SUFFIX,lojaiphone.com.br,apple
 HOST-SUFFIX,lovebeatsdr.com,apple
 HOST-SUFFIX,lovemarca.com,apple
+HOST-SUFFIX,ls-apple.com.akadns.net,apple
 HOST-SUFFIX,mac-mini.com,apple
 HOST-SUFFIX,mac.com,apple
 HOST-SUFFIX,mac.com.au,apple
@@ -1481,6 +1486,7 @@ HOST-SUFFIX,onlineapplestore.com,apple
 HOST-SUFFIX,onlinemonsterbeatsonsale.com,apple
 HOST-SUFFIX,onlyiphone5case.com,apple
 HOST-SUFFIX,onsalekey.com,apple
+HOST-SUFFIX,origin-apple.com.akadns.net,apple
 HOST-SUFFIX,oscdn.apple.com,apple
 HOST-SUFFIX,oscdn.origin-apple.com.akadns.net,apple
 HOST-SUFFIX,osxapps.itunes.apple.com,apple
@@ -1642,7 +1648,6 @@ HOST-SUFFIX,webobjects.net,apple
 HOST-SUFFIX,wpewebkit.org,apple
 HOST-SUFFIX,wuxiapple.com,apple
 HOST-SUFFIX,wwapple.net,apple
-HOST-SUFFIX,www-cdn.icloud.com.akadns.net,apple
 HOST-SUFFIX,www-sms-apple.com,apple
 HOST-SUFFIX,www.apple.com,apple
 HOST-SUFFIX,www.apple.com.edgekey.net.globalredir.akadns.net,apple

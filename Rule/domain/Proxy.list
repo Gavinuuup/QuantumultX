@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/Proxy.list
 # Policy: Proxy
-# Total: 27262
+# Total: 27263
 
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,01.org,Proxy
@@ -1373,6 +1373,7 @@ HOST-SUFFIX,alibabacloud.com.hk,Proxy
 HOST-SUFFIX,alibabacloud.com.my,Proxy
 HOST-SUFFIX,alibabacloud.com.sg,Proxy
 HOST-SUFFIX,alibabacloud.com.tw,Proxy
+HOST-SUFFIX,alibabacloudsso.com,Proxy
 HOST-SUFFIX,alicloud.com,Proxy
 HOST-SUFFIX,alienware.ae,Proxy
 HOST-SUFFIX,alienware.at,Proxy
