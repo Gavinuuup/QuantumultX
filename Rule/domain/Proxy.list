@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/Proxy.list
 # Policy: Proxy
-# Total: 27263
+# Total: 27259
 
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,01.org,Proxy
@@ -1986,7 +1986,6 @@ HOST-SUFFIX,apple.co.th,Proxy
 HOST-SUFFIX,apple.co.uk,Proxy
 HOST-SUFFIX,apple.com,Proxy
 HOST-SUFFIX,apple.com.af,Proxy
-HOST-SUFFIX,apple.com.akadns.net,Proxy
 HOST-SUFFIX,apple.com.au,Proxy
 HOST-SUFFIX,apple.com.bo,Proxy
 HOST-SUFFIX,apple.com.br,Proxy
@@ -5977,7 +5976,6 @@ HOST-SUFFIX,comsoc.org,Proxy
 HOST-SUFFIX,conair.me,Proxy
 HOST-SUFFIX,conan.xxx,Proxy
 HOST-SUFFIX,conda.io,Proxy
-HOST-SUFFIX,configuration-lb.ls-apple.com.akadns.net,Proxy
 HOST-SUFFIX,connaissancesfinancierespratiques.ca,Proxy
 HOST-SUFFIX,connect-in-canada.com,Proxy
 HOST-SUFFIX,connectcommerce.hk,Proxy
@@ -19503,7 +19501,6 @@ HOST-SUFFIX,purextc.com,Proxy
 HOST-SUFFIX,puripuriunkomura.com,Proxy
 HOST-SUFFIX,pursuestar.com,Proxy
 HOST-SUFFIX,pururin.to,Proxy
-HOST-SUFFIX,push-apple.com.akadns.net,Proxy
 HOST-SUFFIX,pushgrow.io,Proxy
 HOST-SUFFIX,pussy-pics.net,Proxy
 HOST-SUFFIX,pussy3dporn.com,Proxy
@@ -25737,7 +25734,6 @@ HOST-SUFFIX,wwitv.com,Proxy
 HOST-SUFFIX,wwr-stardom.com,Proxy
 HOST-SUFFIX,wwtbam.com,Proxy
 HOST-SUFFIX,www-bestbuystores.com,Proxy
-HOST-SUFFIX,www-cdn.icloud.com.akadns.net,Proxy
 HOST-SUFFIX,www-facebook.com,Proxy
 HOST-SUFFIX,www-paypal.info,Proxy
 HOST-SUFFIX,www-paypal.us,Proxy

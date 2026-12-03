@@ -1,8 +1,9 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-games.list
 # Policy: category-games
-# Total: 1068
+# Total: 1081
 
 HOST-SUFFIX,100classicbooks.com,category-games
+HOST-SUFFIX,123u.com,category-games
 HOST-SUFFIX,17173.com,category-games
 HOST-SUFFIX,17173cdn.com,category-games
 HOST-SUFFIX,1y.com,category-games
@@ -57,6 +58,7 @@ HOST-SUFFIX,66rpg.com,category-games
 HOST-SUFFIX,71acg.com,category-games
 HOST-SUFFIX,71acg.net,category-games
 HOST-SUFFIX,7k7k.com,category-games
+HOST-SUFFIX,7road.com,category-games
 HOST-SUFFIX,9game.cn,category-games
 HOST-SUFFIX,9xgame.com,category-games
 HOST-SUFFIX,a.ppy.sh,category-games
@@ -375,6 +377,7 @@ HOST-SUFFIX,honkaistarrail.com,category-games
 HOST-SUFFIX,hoyo.link,category-games
 HOST-SUFFIX,hoyolab.com,category-games
 HOST-SUFFIX,hoyoverse.com,category-games
+HOST-SUFFIX,huanle.com,category-games
 HOST-SUFFIX,humancoexperience.com,category-games
 HOST-SUFFIX,humblebundle.com,category-games
 HOST-SUFFIX,hutpromos.com,category-games
@@ -393,6 +396,7 @@ HOST-SUFFIX,jiaoyimao.com,category-games
 HOST-SUFFIX,joinsquad.com,category-games
 HOST-SUFFIX,joyjoy.net,category-games
 HOST-SUFFIX,juequling.com,category-games
+HOST-SUFFIX,juwan.com,category-games
 HOST-SUFFIX,kgisystems.com,category-games
 HOST-SUFFIX,king.com,category-games
 HOST-SUFFIX,kirbysepicyarn.com,category-games
@@ -412,6 +416,7 @@ HOST-SUFFIX,konamiopen.jp,category-games
 HOST-SUFFIX,konamisportsclub.jp,category-games
 HOST-SUFFIX,konamistyle.jp,category-games
 HOST-SUFFIX,kraftonde.com,category-games
+HOST-SUFFIX,ku25.com,category-games
 HOST-SUFFIX,kyurem.com,category-games
 HOST-SUFFIX,langrenclub.com,category-games
 HOST-SUFFIX,laohu.com,category-games
@@ -434,6 +439,7 @@ HOST-SUFFIX,ledu.com,category-games
 HOST-SUFFIX,legendofzelda.cn,category-games
 HOST-SUFFIX,legendofzelda.com.cn,category-games
 HOST-SUFFIX,leyuansu.com,category-games
+HOST-SUFFIX,lezi.com,category-games
 HOST-SUFFIX,limbuscompany.global,category-games
 HOST-SUFFIX,limbuscompanyapi.com,category-games
 HOST-SUFFIX,limbuscompanycdn.org,category-games
@@ -452,6 +458,7 @@ HOST-SUFFIX,lolstatic.com,category-games
 HOST-SUFFIX,lolusercontent.com,category-games
 HOST-SUFFIX,longtugame.com,category-games
 HOST-SUFFIX,lordofultima.com,category-games
+HOST-SUFFIX,lovengame.com,category-games
 HOST-SUFFIX,loverslab.com,category-games
 HOST-SUFFIX,lowiro.com,category-games
 HOST-SUFFIX,lpl.com.cn,category-games
@@ -752,7 +759,9 @@ HOST-SUFFIX,rsg.sc,category-games
 HOST-SUFFIX,rstatic.net,category-games
 HOST-SUFFIX,rtm.tnt-ea.com,category-games
 HOST-SUFFIX,ruinedking.com,category-games
+HOST-SUFFIX,ruyi.cn,category-games
 HOST-SUFFIX,s.team,category-games
+HOST-SUFFIX,sanguosha.cn,category-games
 HOST-SUFFIX,sanguosha.com,category-games
 HOST-SUFFIX,sdo.com,category-games
 HOST-SUFFIX,seagroup.com,category-games
@@ -966,6 +975,7 @@ HOST-SUFFIX,vrzwk.com,category-games
 HOST-SUFFIX,vrzwk.net,category-games
 HOST-SUFFIX,vrzwk.top,category-games
 HOST-SUFFIX,wahlap.net,category-games
+HOST-SUFFIX,wan.com,category-games
 HOST-SUFFIX,wanmei.com,category-games
 HOST-SUFFIX,wanwan4399.com,category-games
 HOST-SUFFIX,wargaming.com,category-games
@@ -1049,6 +1059,7 @@ HOST-SUFFIX,ylands.com,category-games
 HOST-SUFFIX,ynoproject.net,category-games
 HOST-SUFFIX,yo-star.com,category-games
 HOST-SUFFIX,yogify.com,category-games
+HOST-SUFFIX,yokagames.com,category-games
 HOST-SUFFIX,yokaverse.com,category-games
 HOST-SUFFIX,yoshisnewisland.com,category-games
 HOST-SUFFIX,yostar-pictures.co.jp,category-games
@@ -1066,6 +1077,8 @@ HOST-SUFFIX,yysls.cn,category-games
 HOST-SUFFIX,zenlesszonezero.com,category-games
 HOST-SUFFIX,zhuoyou.com,category-games
 HOST-SUFFIX,zjshulong.com,category-games
+HOST-SUFFIX,zt-g.com,category-games
+HOST-SUFFIX,ztgame.com,category-games
 HOST-SUFFIX,zx.com,category-games
 HOST-SUFFIX,zynga.com,category-games
 HOST-SUFFIX,zyngaplayersupport.com,category-games
