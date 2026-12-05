@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geoip/facebook.list
 # Policy: facebook
-# Total: 122
+# Total: 124
 
 IP-CIDR,102.132.112.0/24,facebook
 IP-CIDR,102.132.115.0/24,facebook
@@ -86,18 +86,18 @@ IP6-CIDR,2620:0:1c00::/40,facebook
 IP6-CIDR,2620:10d:c090::/44,facebook
 IP6-CIDR,2a03:2880::/32,facebook
 IP6-CIDR,2a03:2887:ff00::/48,facebook
-IP6-CIDR,2a03:2887:ff03::/48,facebook
-IP6-CIDR,2a03:2887:ff05::/48,facebook
-IP6-CIDR,2a03:2887:ff06::/47,facebook
+IP6-CIDR,2a03:2887:ff04::/46,facebook
 IP6-CIDR,2a03:2887:ff09::/48,facebook
 IP6-CIDR,2a03:2887:ff0a::/48,facebook
 IP6-CIDR,2a03:2887:ff1b::/48,facebook
+IP6-CIDR,2a03:2887:ff1d::/48,facebook
 IP6-CIDR,2a03:2887:ff1e::/48,facebook
 IP6-CIDR,2a03:2887:ff20::/48,facebook
 IP6-CIDR,2a03:2887:ff22::/47,facebook
 IP6-CIDR,2a03:2887:ff27::/48,facebook
 IP6-CIDR,2a03:2887:ff28::/46,facebook
 IP6-CIDR,2a03:2887:ff2e::/47,facebook
+IP6-CIDR,2a03:2887:ff30::/48,facebook
 IP6-CIDR,2a03:2887:ff33::/48,facebook
 IP6-CIDR,2a03:2887:ff37::/48,facebook
 IP6-CIDR,2a03:2887:ff38::/46,facebook
@@ -107,7 +107,9 @@ IP6-CIDR,2a03:2887:ff44::/47,facebook
 IP6-CIDR,2a03:2887:ff48::/46,facebook
 IP6-CIDR,2a03:2887:ff4d::/48,facebook
 IP6-CIDR,2a03:2887:ff4e::/47,facebook
-IP6-CIDR,2a03:2887:ff50::/45,facebook
+IP6-CIDR,2a03:2887:ff51::/48,facebook
+IP6-CIDR,2a03:2887:ff52::/47,facebook
+IP6-CIDR,2a03:2887:ff54::/46,facebook
 IP6-CIDR,2a03:2887:ff58::/47,facebook
 IP6-CIDR,2a03:2887:ff5a::/48,facebook
 IP6-CIDR,2a03:2887:ff5f::/48,facebook

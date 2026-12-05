@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/Proxy.list
 # Policy: Proxy
-# Total: 27259
+# Total: 27262
 
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,01.org,Proxy
@@ -18359,6 +18359,7 @@ HOST-SUFFIX,paysitesreviews.net,Proxy
 HOST-SUFFIX,paywb.com,Proxy
 HOST-SUFFIX,paywb.ru,Proxy
 HOST-SUFFIX,payypal.com,Proxy
+HOST-SUFFIX,payzonaecom.com,Proxy
 HOST-SUFFIX,pbabes.com,Proxy
 HOST-SUFFIX,pbjar1205.pro,Proxy
 HOST-SUFFIX,pbs.org,Proxy
@@ -24290,6 +24291,7 @@ HOST-SUFFIX,viacomcbspressexpress.com,Proxy
 HOST-SUFFIX,viber.co,Proxy
 HOST-SUFFIX,viber.com,Proxy
 HOST-SUFFIX,viber.me,Proxy
+HOST-SUFFIX,vibes.ai,Proxy
 HOST-SUFFIX,victimsofcommunism.org,Proxy
 HOST-SUFFIX,vid.me,Proxy
 HOST-SUFFIX,vidble.com,Proxy
@@ -26663,6 +26665,7 @@ HOST-SUFFIX,yazhouse8.com,Proxy
 HOST-SUFFIX,yb-payment.ru,Proxy
 HOST-SUFFIX,yccdn.ru,Proxy
 HOST-SUFFIX,yclients.com,Proxy
+HOST-SUFFIX,yclients.ru,Proxy
 HOST-SUFFIX,ycombinator.com,Proxy
 HOST-SUFFIX,ydb.tech,Proxy
 HOST-SUFFIX,ydn.com.tw,Proxy
