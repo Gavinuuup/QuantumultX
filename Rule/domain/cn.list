@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/cn.list
 # Policy: cn
-# Total: 110235
+# Total: 110236
 
 HOST-SUFFIX,0.zone,cn
 HOST-SUFFIX,00.net,cn
@@ -106661,6 +106661,7 @@ HOST-SUFFIX,zhaoshizhou.xyz,cn
 HOST-SUFFIX,zhaosuliao.com,cn
 HOST-SUFFIX,zhaosw.com,cn
 HOST-SUFFIX,zhaota8.com,cn
+HOST-SUFFIX,zhaotab.com,cn
 HOST-SUFFIX,zhaouc.com,cn
 HOST-SUFFIX,zhaouc.net,cn
 HOST-SUFFIX,zhaowenyu.com,cn

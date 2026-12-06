@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/Proxy.list
 # Policy: Proxy
-# Total: 27262
+# Total: 27267
 
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,01.org,Proxy
@@ -17864,6 +17864,7 @@ HOST-SUFFIX,openaiassets.blob.core.windows.net,Proxy
 HOST-SUFFIX,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,Proxy
 HOST-SUFFIX,openaicom.imgix.net,Proxy
 HOST-SUFFIX,openaicomproductionae4b.blob.core.windows.net,Proxy
+HOST-SUFFIX,openaimerge.com,Proxy
 HOST-SUFFIX,openamt.com,Proxy
 HOST-SUFFIX,openapiplatform.com,Proxy
 HOST-SUFFIX,openapiservice.com,Proxy
@@ -19561,6 +19562,7 @@ HOST-SUFFIX,qcmod.xyz,Proxy
 HOST-SUFFIX,qcomgeo2.com,Proxy
 HOST-SUFFIX,qctconnect.com,Proxy
 HOST-SUFFIX,qdiehzz7.me,Proxy
+HOST-SUFFIX,qgcmz.com,Proxy
 HOST-SUFFIX,qgirl.com.tw,Proxy
 HOST-SUFFIX,qi-gong.me,Proxy
 HOST-SUFFIX,qianbai.tw,Proxy
@@ -20722,6 +20724,7 @@ HOST-SUFFIX,seaporn.org,Proxy
 HOST-SUFFIX,search.aol.com,Proxy
 HOST-SUFFIX,search.com,Proxy
 HOST-SUFFIX,search.xxx,Proxy
+HOST-SUFFIX,searchgpt.com,Proxy
 HOST-SUFFIX,searchlightpictures.com,Proxy
 HOST-SUFFIX,searx.me,Proxy
 HOST-SUFFIX,seasidestory.tokyo,Proxy
@@ -25001,6 +25004,7 @@ HOST-SUFFIX,waa.tw,Proxy
 HOST-SUFFIX,waccas.com,Proxy
 HOST-SUFFIX,wadax.ne.jp,Proxy
 HOST-SUFFIX,waffle1999.com,Proxy
+HOST-SUFFIX,waifulabs.com,Proxy
 HOST-SUFFIX,waildberies.ru,Proxy
 HOST-SUFFIX,wainao.me,Proxy
 HOST-SUFFIX,waisongcha.com,Proxy
@@ -26091,6 +26095,7 @@ HOST-SUFFIX,xn--r8jwklh769hk43amcfoyl3z3a.com,Proxy
 HOST-SUFFIX,xn--ruq8a011kt6y.xn--hxt814e,Proxy
 HOST-SUFFIX,xn--sgt856gbjl.cc,Proxy
 HOST-SUFFIX,xn--sjqr38j.com,Proxy
+HOST-SUFFIX,xn--tiq30f9x7a5ym3tz.com,Proxy
 HOST-SUFFIX,xn--tkry91n.com,Proxy
 HOST-SUFFIX,xn--u2u927b.com,Proxy
 HOST-SUFFIX,xn--ubt498knmf.com,Proxy

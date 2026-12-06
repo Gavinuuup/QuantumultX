@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-cryptocurrency.list
 # Policy: category-cryptocurrency
-# Total: 241
+# Total: 247
 
 HOST-SUFFIX,1inch.io,category-cryptocurrency
 HOST-SUFFIX,aave.com,category-cryptocurrency
@@ -79,6 +79,9 @@ HOST-SUFFIX,bybit.ada.support,category-cryptocurrency
 HOST-SUFFIX,bybit.biz,category-cryptocurrency
 HOST-SUFFIX,bybit.cloud,category-cryptocurrency
 HOST-SUFFIX,bybit.com,category-cryptocurrency
+HOST-SUFFIX,bybit.eu,category-cryptocurrency
+HOST-SUFFIX,bybit.kz,category-cryptocurrency
+HOST-SUFFIX,bybit.org,category-cryptocurrency
 HOST-SUFFIX,bybitglobal.com,category-cryptocurrency
 HOST-SUFFIX,bycbe.com,category-cryptocurrency
 HOST-SUFFIX,bycsi.com,category-cryptocurrency
@@ -122,6 +125,8 @@ HOST-SUFFIX,ethereum.org,category-cryptocurrency
 HOST-SUFFIX,etherscan.io,category-cryptocurrency
 HOST-SUFFIX,fantom.foundation,category-cryptocurrency
 HOST-SUFFIX,fantom.network,category-cryptocurrency
+HOST-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com,category-cryptocurrency
+HOST-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de,category-cryptocurrency
 HOST-SUFFIX,fiat24.com,category-cryptocurrency
 HOST-SUFFIX,flare.network,category-cryptocurrency
 HOST-SUFFIX,fundingrates.xyz,category-cryptocurrency
@@ -231,6 +236,7 @@ HOST-SUFFIX,wisecoin.com,category-cryptocurrency
 HOST-SUFFIX,wiseid.com,category-cryptocurrency
 HOST-SUFFIX,wisekey.com,category-cryptocurrency
 HOST-SUFFIX,wisekey.com.hk,category-cryptocurrency
+HOST-SUFFIX,wsot2022.com,category-cryptocurrency
 HOST-SUFFIX,wynd.network,category-cryptocurrency
 HOST-SUFFIX,wyndlabs.ai,category-cryptocurrency
 HOST-SUFFIX,xhpjc6-cdn-settings.appsflyersdk.com,category-cryptocurrency
