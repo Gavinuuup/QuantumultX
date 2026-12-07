@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/Proxy.list
 # Policy: Proxy
-# Total: 27267
+# Total: 27273
 
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,01.org,Proxy
@@ -4857,6 +4857,9 @@ HOST-SUFFIX,bybit.ada.support,Proxy
 HOST-SUFFIX,bybit.biz,Proxy
 HOST-SUFFIX,bybit.cloud,Proxy
 HOST-SUFFIX,bybit.com,Proxy
+HOST-SUFFIX,bybit.eu,Proxy
+HOST-SUFFIX,bybit.kz,Proxy
+HOST-SUFFIX,bybit.org,Proxy
 HOST-SUFFIX,bybitglobal.com,Proxy
 HOST-SUFFIX,bycbe.com,Proxy
 HOST-SUFFIX,bycsi.com,Proxy
@@ -9006,7 +9009,9 @@ HOST-SUFFIX,fetishshrine.com,Proxy
 HOST-SUFFIX,fetlife.com,Proxy
 HOST-SUFFIX,ff.im,Proxy
 HOST-SUFFIX,ffacebook.com,Proxy
+HOST-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com,Proxy
 HOST-SUFFIX,ffddff.com,Proxy
+HOST-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de,Proxy
 HOST-SUFFIX,fffdm.com,Proxy
 HOST-SUFFIX,fffucked.com,Proxy
 HOST-SUFFIX,fflick.com,Proxy
@@ -25622,6 +25627,7 @@ HOST-SUFFIX,wsjmediakit.com,Proxy
 HOST-SUFFIX,wsjplus.com,Proxy
 HOST-SUFFIX,wsjshop.com,Proxy
 HOST-SUFFIX,wsjwine.com,Proxy
+HOST-SUFFIX,wsot2022.com,Proxy
 HOST-SUFFIX,wtfpass.com,Proxy
 HOST-SUFFIX,wtfpeople.com,Proxy
 HOST-SUFFIX,wtmobile.com,Proxy

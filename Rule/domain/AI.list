@@ -1,13 +1,15 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/AI.list
 # Policy: AI
-# Total: 302
+# Total: 310
 
 HOST-SUFFIX,agentclientprotocol.com,AI
 HOST-SUFFIX,ai.com,AI
 HOST-SUFFIX,ai.google.dev,AI
+HOST-SUFFIX,ai.meta.com,AI
 HOST-SUFFIX,ai.studio,AI
 HOST-SUFFIX,aicode.googleapis.com,AI
 HOST-SUFFIX,aida.googleapis.com,AI
+HOST-SUFFIX,aidemos.meta.com,AI
 HOST-SUFFIX,aiproxy.io,AI
 HOST-SUFFIX,aisandbox-pa.googleapis.com,AI
 HOST-SUFFIX,aistudio.google.com,AI
@@ -195,6 +197,7 @@ HOST-SUFFIX,launchdarkly.com,AI
 HOST-SUFFIX,leonardo.ai,AI
 HOST-SUFFIX,livekit.cloud,AI
 HOST-SUFFIX,liveperson.net,AI
+HOST-SUFFIX,llama.com,AI
 HOST-SUFFIX,lmstudio.ai,AI
 HOST-SUFFIX,lovart.ai,AI
 HOST-SUFFIX,lpsnmedia.net,AI
@@ -225,6 +228,8 @@ HOST-SUFFIX,notegpt.io,AI
 HOST-SUFFIX,nousresearch.com,AI
 HOST-SUFFIX,novelai.net,AI
 HOST-SUFFIX,o1158394.ingest.us.sentry.io,AI
+HOST-SUFFIX,o207216.ingest.sentry.io,AI
+HOST-SUFFIX,o207216.ingest.us.sentry.io,AI
 HOST-SUFFIX,o33249.ingest.sentry.io,AI
 HOST-SUFFIX,o33249.ingest.us.sentry.io,AI
 HOST-SUFFIX,oaifree.com,AI
@@ -245,6 +250,7 @@ HOST-SUFFIX,openaiassets.blob.core.windows.net,AI
 HOST-SUFFIX,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,AI
 HOST-SUFFIX,openaicom.imgix.net,AI
 HOST-SUFFIX,openaicomproductionae4b.blob.core.windows.net,AI
+HOST-SUFFIX,openaimerge.com,AI
 HOST-SUFFIX,openart.ai,AI
 HOST-SUFFIX,openclaw.ai,AI
 HOST-SUFFIX,opencode.ai,AI
@@ -271,6 +277,7 @@ HOST-SUFFIX,replicate.com,AI
 HOST-SUFFIX,replika.com,AI
 HOST-SUFFIX,robinfrontend-pa.googleapis.com,AI
 HOST-SUFFIX,runwayml.com,AI
+HOST-SUFFIX,searchgpt.com,AI
 HOST-SUFFIX,segment.io,AI
 HOST-SUFFIX,sentry.io,AI
 HOST-SUFFIX,servd-anthropic-website.b-cdn.net,AI
@@ -295,6 +302,7 @@ HOST-SUFFIX,trae.ai,AI
 HOST-SUFFIX,tripo3d.ai,AI
 HOST-SUFFIX,turn.livekit.cloud,AI
 HOST-SUFFIX,typesafe.ai,AI
+HOST-SUFFIX,vibes.ai,AI
 HOST-SUFFIX,webchannel-alkalimakersuite-pa.clients6.google.com,AI
 HOST-SUFFIX,windsurf.build,AI
 HOST-SUFFIX,windsurf.com,AI
