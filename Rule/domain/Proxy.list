@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/Proxy.list
 # Policy: Proxy
-# Total: 27273
+# Total: 27272
 
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,01.org,Proxy
@@ -17370,13 +17370,9 @@ HOST-SUFFIX,ntdvn.com,Proxy
 HOST-SUFFIX,nthlink.com,Proxy
 HOST-SUFFIX,ntl.fyi,Proxy
 HOST-SUFFIX,ntnews.com.au,Proxy
-HOST-SUFFIX,ntp-b.nist.gov,Proxy
-HOST-SUFFIX,ntp-c.colorado.edu,Proxy
-HOST-SUFFIX,ntp-d.nist.gov,Proxy
 HOST-SUFFIX,ntp-os01.ocn.ad.jp,Proxy
 HOST-SUFFIX,ntp-tk01.ocn.ad.jp,Proxy
 HOST-SUFFIX,ntp-tk02.ocn.ad.jp,Proxy
-HOST-SUFFIX,ntp-wwv.nist.gov,Proxy
 HOST-SUFFIX,ntp.dnsbalance.ring.gr.jp,Proxy
 HOST-SUFFIX,ntp.fiord.ru,Proxy
 HOST-SUFFIX,ntp.jst.mfeed.ad.jp,Proxy
@@ -19684,6 +19680,8 @@ HOST-SUFFIX,qwant.com,Proxy
 HOST-SUFFIX,qwant.de,Proxy
 HOST-SUFFIX,qwant.fr,Proxy
 HOST-SUFFIX,qwant.it,Proxy
+HOST-SUFFIX,qwen.ai,Proxy
+HOST-SUFFIX,qwenlm.ai,Proxy
 HOST-SUFFIX,qysg.cc,Proxy
 HOST-SUFFIX,qysg7.buzz,Proxy
 HOST-SUFFIX,qysg8.buzz,Proxy
@@ -22030,6 +22028,7 @@ HOST-SUFFIX,stc-server.com,Proxy
 HOST-SUFFIX,stc.com.sa,Proxy
 HOST-SUFFIX,stcroixmosquito.com,Proxy
 HOST-SUFFIX,stcroixmosquitoproject.com,Proxy
+HOST-SUFFIX,stdtime.gov.hk,Proxy
 HOST-SUFFIX,stealthex.io,Proxy
 HOST-SUFFIX,steam-api.com,Proxy
 HOST-SUFFIX,steam-chat.com,Proxy
@@ -23051,14 +23050,18 @@ HOST-SUFFIX,time-messenger.ru,Proxy
 HOST-SUFFIX,time.apple.com,Proxy
 HOST-SUFFIX,time.asia.apple.com,Proxy
 HOST-SUFFIX,time.aws.com,Proxy
+HOST-SUFFIX,time.chu.nrc.ca,Proxy
 HOST-SUFFIX,time.cloudflare.com,Proxy
 HOST-SUFFIX,time.com,Proxy
 HOST-SUFFIX,time.euro.apple.com,Proxy
 HOST-SUFFIX,time.facebook.com,Proxy
 HOST-SUFFIX,time.google.com,Proxy
 HOST-SUFFIX,time.gov,Proxy
+HOST-SUFFIX,time.hko.hk,Proxy
 HOST-SUFFIX,time.nist.gov,Proxy
 HOST-SUFFIX,time.nrc.ca,Proxy
+HOST-SUFFIX,time.smg.gov.mo,Proxy
+HOST-SUFFIX,time.ufe.cz,Proxy
 HOST-SUFFIX,time.windows.com,Proxy
 HOST-SUFFIX,time1.facebook.com,Proxy
 HOST-SUFFIX,time1.google.com,Proxy
@@ -23942,11 +23945,7 @@ HOST-SUFFIX,ustibetcommittee.org,Proxy
 HOST-SUFFIX,ustream.tv,Proxy
 HOST-SUFFIX,usvimosquito.com,Proxy
 HOST-SUFFIX,usvimosquitoproject.com,Proxy
-HOST-SUFFIX,ut1-time.colorado.edu,Proxy
 HOST-SUFFIX,ut1-wwv.nist.gov,Proxy
-HOST-SUFFIX,utcnist.colorado.edu,Proxy
-HOST-SUFFIX,utcnist2.colorado.edu,Proxy
-HOST-SUFFIX,utcnist3.colorado.edu,Proxy
 HOST-SUFFIX,utdstc.com,Proxy
 HOST-SUFFIX,utopianpal.com,Proxy
 HOST-SUFFIX,uts-api.itunes.apple.com,Proxy
