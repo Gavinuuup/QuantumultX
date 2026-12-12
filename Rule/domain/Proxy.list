@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/Proxy.list
 # Policy: Proxy
-# Total: 27272
+# Total: 27273
 
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,01.org,Proxy
@@ -4814,6 +4814,7 @@ HOST-SUFFIX,buycheapbeatsbydreshop.com,Proxy
 HOST-SUFFIX,buycheapbeatsdreuk.com,Proxy
 HOST-SUFFIX,buydrdrebeatbox.com,Proxy
 HOST-SUFFIX,buyfast-paysmart.net,Proxy
+HOST-SUFFIX,buygpt.pro,Proxy
 HOST-SUFFIX,buyingfacebooklikes.com,Proxy
 HOST-SUFFIX,buyitnow.com,Proxy
 HOST-SUFFIX,buyitnow.net,Proxy
