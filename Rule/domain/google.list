@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/google.list
 # Policy: google
-# Total: 1053
+# Total: 1059
 
 HOST-SUFFIX,0emm.com,google
 HOST-SUFFIX,1e100.net,google
@@ -27,7 +27,11 @@ HOST-SUFFIX,adwords.com,google
 HOST-SUFFIX,adwordsexpress.com,google
 HOST-SUFFIX,ai.google.dev,google
 HOST-SUFFIX,ai.studio,google
+HOST-SUFFIX,aicode.clients.google.com,google
+HOST-SUFFIX,aicode.clients6.google.com,google
+HOST-SUFFIX,alkalicore-pa.clients.google.com,google
 HOST-SUFFIX,alkalicore-pa.clients6.google.com,google
+HOST-SUFFIX,alkalimakersuite-pa.clients.google.com,google
 HOST-SUFFIX,alkalimakersuite-pa.clients6.google.com,google
 HOST-SUFFIX,alt1-mtalk.google.com,google
 HOST-SUFFIX,alt2-mtalk.google.com,google
@@ -46,6 +50,7 @@ HOST-SUFFIX,androidify.com,google
 HOST-SUFFIX,angulardart.org,google
 HOST-SUFFIX,antigravity-pa.googleapis.com,google
 HOST-SUFFIX,antigravity.googleapis.com,google
+HOST-SUFFIX,antigravity.static.usercontent.goog,google
 HOST-SUFFIX,api.ai,google
 HOST-SUFFIX,apigee.com,google
 HOST-SUFFIX,app-ads-services.com,google
@@ -851,6 +856,7 @@ HOST-SUFFIX,wear.googleapis.com,google
 HOST-SUFFIX,web.app,google
 HOST-SUFFIX,web.dev,google
 HOST-SUFFIX,webappfieldguide.com,google
+HOST-SUFFIX,webchannel-alkalimakersuite-pa.clients.google.com,google
 HOST-SUFFIX,webchannel-alkalimakersuite-pa.clients6.google.com,google
 HOST-SUFFIX,webmproject.org,google
 HOST-SUFFIX,webpkgcache.com,google
