@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/Proxy.list
 # Policy: Proxy
-# Total: 27273
+# Total: 27280
 
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,01.org,Proxy
@@ -1095,6 +1095,8 @@ HOST-SUFFIX,ai7995.site,Proxy
 HOST-SUFFIX,ai91porn.cc,Proxy
 HOST-SUFFIX,aiaa.org,Proxy
 HOST-SUFFIX,aiasahi.jp,Proxy
+HOST-SUFFIX,aicode.clients.google.com,Proxy
+HOST-SUFFIX,aicode.clients6.google.com,Proxy
 HOST-SUFFIX,aicu.cc,Proxy
 HOST-SUFFIX,aidc.com.tw,Proxy
 HOST-SUFFIX,aihub.top,Proxy
@@ -1425,7 +1427,9 @@ HOST-SUFFIX,alivevmax.com,Proxy
 HOST-SUFFIX,alivevue.com,Proxy
 HOST-SUFFIX,aljazeera.com,Proxy
 HOST-SUFFIX,aljazeera.net,Proxy
+HOST-SUFFIX,alkalicore-pa.clients.google.com,Proxy
 HOST-SUFFIX,alkalicore-pa.clients6.google.com,Proxy
+HOST-SUFFIX,alkalimakersuite-pa.clients.google.com,Proxy
 HOST-SUFFIX,alkalimakersuite-pa.clients6.google.com,Proxy
 HOST-SUFFIX,alkasir.com,Proxy
 HOST-SUFFIX,all-sex-links.com,Proxy
@@ -1831,6 +1835,7 @@ HOST-SUFFIX,anthropic.com,Proxy
 HOST-SUFFIX,anthropic.team,Proxy
 HOST-SUFFIX,antigravity-pa.googleapis.com,Proxy
 HOST-SUFFIX,antigravity.googleapis.com,Proxy
+HOST-SUFFIX,antigravity.static.usercontent.goog,Proxy
 HOST-SUFFIX,antiphishing.nl,Proxy
 HOST-SUFFIX,antiphishing.ru,Proxy
 HOST-SUFFIX,antiwave.net,Proxy
@@ -19682,6 +19687,7 @@ HOST-SUFFIX,qwant.de,Proxy
 HOST-SUFFIX,qwant.fr,Proxy
 HOST-SUFFIX,qwant.it,Proxy
 HOST-SUFFIX,qwen.ai,Proxy
+HOST-SUFFIX,qwen.com,Proxy
 HOST-SUFFIX,qwenlm.ai,Proxy
 HOST-SUFFIX,qysg.cc,Proxy
 HOST-SUFFIX,qysg7.buzz,Proxy
@@ -25162,6 +25168,7 @@ HOST-SUFFIX,webcamjackers.com,Proxy
 HOST-SUFFIX,webcammedellin.co,Proxy
 HOST-SUFFIX,webcams.tv,Proxy
 HOST-SUFFIX,webcamtubexxx.com,Proxy
+HOST-SUFFIX,webchannel-alkalimakersuite-pa.clients.google.com,Proxy
 HOST-SUFFIX,webchannel-alkalimakersuite-pa.clients6.google.com,Proxy
 HOST-SUFFIX,webcitation.org,Proxy
 HOST-SUFFIX,webex.ca,Proxy
