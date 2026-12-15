@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/AI.list
 # Policy: AI
-# Total: 310
+# Total: 312
 
 HOST-SUFFIX,agentclientprotocol.com,AI
 HOST-SUFFIX,ai.com,AI
@@ -273,6 +273,8 @@ HOST-SUFFIX,proactivebackend-pa.googleapis.com,AI
 HOST-SUFFIX,production-copilot-host-westus.webpubsub.azure.com,AI
 HOST-SUFFIX,production-openaicom-storage.azureedge.net,AI
 HOST-SUFFIX,qoder.com,AI
+HOST-SUFFIX,qwen.ai,AI
+HOST-SUFFIX,qwenlm.ai,AI
 HOST-SUFFIX,replicate.com,AI
 HOST-SUFFIX,replika.com,AI
 HOST-SUFFIX,robinfrontend-pa.googleapis.com,AI
