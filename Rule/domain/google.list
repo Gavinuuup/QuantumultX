@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/google.list
 # Policy: google
-# Total: 1059
+# Total: 1062
 
 HOST-SUFFIX,0emm.com,google
 HOST-SUFFIX,1e100.net,google
@@ -235,6 +235,7 @@ HOST-SUFFIX,docs.new,google
 HOST-SUFFIX,doubleclick-cn.net,google
 HOST-SUFFIX,doubleclick.cn,google
 HOST-SUFFIX,doubleclick.com,google
+HOST-SUFFIX,doubleclick.ne.jp,google
 HOST-SUFFIX,doubleclick.net,google
 HOST-SUFFIX,download.mlcc.google.com,google
 HOST-SUFFIX,download.tensorflow.google.com,google
@@ -274,6 +275,7 @@ HOST-SUFFIX,foofle.com,google
 HOST-SUFFIX,froogle.com,google
 HOST-SUFFIX,fuchsia.dev,google
 HOST-SUFFIX,g-tun.com,google
+HOST-SUFFIX,g.ai,google
 HOST-SUFFIX,g.cn,google
 HOST-SUFFIX,g.co,google
 HOST-SUFFIX,g.dev,google
@@ -894,6 +896,7 @@ HOST-SUFFIX,xn--qcka1pmc,google
 HOST-SUFFIX,xplr.co,google
 HOST-SUFFIX,youtu.be,google
 HOST-SUFFIX,youtube,google
+HOST-SUFFIX,youtube-3rd-party.com,google
 HOST-SUFFIX,youtube-nocookie.com,google
 HOST-SUFFIX,youtube.ae,google
 HOST-SUFFIX,youtube.al,google

@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/youtube.list
 # Policy: youtube
-# Total: 178
+# Total: 179
 
 HOST-SUFFIX,ads.youtube.com,youtube
 HOST-SUFFIX,ggpht.cn,youtube
@@ -10,6 +10,7 @@ HOST-SUFFIX,wide-youtube.l.google.com,youtube
 HOST-SUFFIX,withyoutube.com,youtube
 HOST-SUFFIX,youtu.be,youtube
 HOST-SUFFIX,youtube,youtube
+HOST-SUFFIX,youtube-3rd-party.com,youtube
 HOST-SUFFIX,youtube-nocookie.com,youtube
 HOST-SUFFIX,youtube-ui.l.google.com,youtube
 HOST-SUFFIX,youtube.ae,youtube

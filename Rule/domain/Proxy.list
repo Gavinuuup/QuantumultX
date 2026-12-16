@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/Proxy.list
 # Policy: Proxy
-# Total: 27280
+# Total: 27283
 
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,01.org,Proxy
@@ -1348,6 +1348,7 @@ HOST-SUFFIX,alexa.com,Proxy
 HOST-SUFFIX,alexanderstreet.com,Proxy
 HOST-SUFFIX,alfa.me,Proxy
 HOST-SUFFIX,alfabank.ru,Proxy
+HOST-SUFFIX,alfabank.sale,Proxy
 HOST-SUFFIX,alfabank.st,Proxy
 HOST-SUFFIX,alfadirect.ru,Proxy
 HOST-SUFFIX,alfera.com.hk,Proxy
@@ -22409,6 +22410,7 @@ HOST-SUFFIX,t-msedge.net,Proxy
 HOST-SUFFIX,t-ofp.ru,Proxy
 HOST-SUFFIX,t-pulse.ru,Proxy
 HOST-SUFFIX,t-splines.com,Proxy
+HOST-SUFFIX,t-static-wv.ru,Proxy
 HOST-SUFFIX,t-static.ru,Proxy
 HOST-SUFFIX,t-stekovka.ru,Proxy
 HOST-SUFFIX,t-tech.dev,Proxy
@@ -22523,6 +22525,7 @@ HOST-SUFFIX,taylorandfrancis.com,Proxy
 HOST-SUFFIX,taylorfrancis.com,Proxy
 HOST-SUFFIX,tb-esim.ru,Proxy
 HOST-SUFFIX,tb.pro,Proxy
+HOST-SUFFIX,tb.ru,Proxy
 HOST-SUFFIX,tbank-online.com,Proxy
 HOST-SUFFIX,tbank.ru,Proxy
 HOST-SUFFIX,tbcollege.org,Proxy
