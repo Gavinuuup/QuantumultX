@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/Proxy.list
 # Policy: Proxy
-# Total: 27290
+# Total: 27292
 
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,01.org,Proxy
@@ -17872,6 +17872,7 @@ HOST-SUFFIX,openaiassets.blob.core.windows.net,Proxy
 HOST-SUFFIX,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,Proxy
 HOST-SUFFIX,openaicom.imgix.net,Proxy
 HOST-SUFFIX,openaicomproductionae4b.blob.core.windows.net,Proxy
+HOST-SUFFIX,openaifoundation.org,Proxy
 HOST-SUFFIX,openaimerge.com,Proxy
 HOST-SUFFIX,openamt.com,Proxy
 HOST-SUFFIX,openapiplatform.com,Proxy
@@ -22428,6 +22429,7 @@ HOST-SUFFIX,t21ipau.nikkei.co.jp,Proxy
 HOST-SUFFIX,t66y.com,Proxy
 HOST-SUFFIX,taa-usa.org,Proxy
 HOST-SUFFIX,taaze.tw,Proxy
+HOST-SUFFIX,tabbit.ai,Proxy
 HOST-SUFFIX,taboola.com,Proxy
 HOST-SUFFIX,tabooporn.tv,Proxy
 HOST-SUFFIX,tabooporns.com,Proxy
