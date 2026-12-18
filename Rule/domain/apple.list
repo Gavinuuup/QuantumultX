@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/apple.list
 # Policy: apple
-# Total: 1670
+# Total: 1672
 
 HOST-SUFFIX,100beatscheap.com,apple
 HOST-SUFFIX,12diasdepresentesdeitunes.com,apple
@@ -62,6 +62,7 @@ HOST-SUFFIX,alchemysynth.com,apple
 HOST-SUFFIX,amp-api-edge-lb-cn.itunes-apple.com.akadns.net,apple
 HOST-SUFFIX,amp-api-edge-lb.itunes-apple.com.akadns.net,apple
 HOST-SUFFIX,amp-api-edge.apps.apple.com,apple
+HOST-SUFFIX,amp-api-edge.media.apple.com,apple
 HOST-SUFFIX,amp-api-edge.music.apple.com,apple
 HOST-SUFFIX,amp-api-search-edge.apps.apple.com,apple
 HOST-SUFFIX,amp-api-updates.apps.apple.com,apple
@@ -1540,6 +1541,7 @@ HOST-SUFFIX,s4.mzstatic.com,apple
 HOST-SUFFIX,s5.mzstatic.com,apple
 HOST-SUFFIX,salebeatslasteststyle4you.com,apple
 HOST-SUFFIX,saleblackfridaydrebeats.com,apple
+HOST-SUFFIX,sandbox.itunes.apple.com,apple
 HOST-SUFFIX,se-edge.itunes.apple.com,apple
 HOST-SUFFIX,se2.itunes.apple.com,apple
 HOST-SUFFIX,search.itunes.apple.com,apple
