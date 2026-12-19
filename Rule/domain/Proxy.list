@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/Proxy.list
 # Policy: Proxy
-# Total: 26823
+# Total: 26824
 
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,01.org,Proxy
@@ -13114,6 +13114,7 @@ HOST-SUFFIX,itmedia.co.jp,Proxy
 HOST-SUFFIX,itnel.com,Proxy
 HOST-SUFFIX,itools.info,Proxy
 HOST-SUFFIX,itripto.com,Proxy
+HOST-SUFFIX,itsacg.com,Proxy
 HOST-SUFFIX,itsbetterwhenyouwinit.com,Proxy
 HOST-SUFFIX,itsfuck.com,Proxy
 HOST-SUFFIX,itshidden.com,Proxy
