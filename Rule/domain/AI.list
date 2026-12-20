@@ -1,12 +1,14 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/AI.list
 # Policy: AI
-# Total: 312
+# Total: 324
 
 HOST-SUFFIX,agentclientprotocol.com,AI
 HOST-SUFFIX,ai.com,AI
 HOST-SUFFIX,ai.google.dev,AI
 HOST-SUFFIX,ai.meta.com,AI
 HOST-SUFFIX,ai.studio,AI
+HOST-SUFFIX,aicode.clients.google.com,AI
+HOST-SUFFIX,aicode.clients6.google.com,AI
 HOST-SUFFIX,aicode.googleapis.com,AI
 HOST-SUFFIX,aida.googleapis.com,AI
 HOST-SUFFIX,aidemos.meta.com,AI
@@ -14,7 +16,9 @@ HOST-SUFFIX,aiproxy.io,AI
 HOST-SUFFIX,aisandbox-pa.googleapis.com,AI
 HOST-SUFFIX,aistudio.google.com,AI
 HOST-SUFFIX,algolia.net,AI
+HOST-SUFFIX,alkalicore-pa.clients.google.com,AI
 HOST-SUFFIX,alkalicore-pa.clients6.google.com,AI
+HOST-SUFFIX,alkalimakersuite-pa.clients.google.com,AI
 HOST-SUFFIX,alkalimakersuite-pa.clients6.google.com,AI
 HOST-SUFFIX,ant.dev,AI
 HOST-SUFFIX,anthropic-com.ghost.io,AI
@@ -26,7 +30,9 @@ HOST-SUFFIX,anthropic.team,AI
 HOST-SUFFIX,antigravity-pa.googleapis.com,AI
 HOST-SUFFIX,antigravity-unleash.goog,AI
 HOST-SUFFIX,antigravity.google,AI
+HOST-SUFFIX,antigravity.google.com,AI
 HOST-SUFFIX,antigravity.googleapis.com,AI
+HOST-SUFFIX,antigravity.static.usercontent.goog,AI
 HOST-SUFFIX,antspace.dev,AI
 HOST-SUFFIX,anythingllm.com,AI
 HOST-SUFFIX,api-iam.intercom.io,AI
@@ -145,6 +151,7 @@ HOST-SUFFIX,events.statsigapi.net,AI
 HOST-SUFFIX,featuregates.org,AI
 HOST-SUFFIX,flow.google,AI
 HOST-SUFFIX,flow.google.com,AI
+HOST-SUFFIX,g.ai,AI
 HOST-SUFFIX,gateway.ai.cloudflare.com,AI
 HOST-SUFFIX,gateway.icloud.com,AI
 HOST-SUFFIX,geller-pa.googleapis.com,AI
@@ -250,6 +257,7 @@ HOST-SUFFIX,openaiassets.blob.core.windows.net,AI
 HOST-SUFFIX,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,AI
 HOST-SUFFIX,openaicom.imgix.net,AI
 HOST-SUFFIX,openaicomproductionae4b.blob.core.windows.net,AI
+HOST-SUFFIX,openaifoundation.org,AI
 HOST-SUFFIX,openaimerge.com,AI
 HOST-SUFFIX,openart.ai,AI
 HOST-SUFFIX,openclaw.ai,AI
@@ -274,6 +282,7 @@ HOST-SUFFIX,production-copilot-host-westus.webpubsub.azure.com,AI
 HOST-SUFFIX,production-openaicom-storage.azureedge.net,AI
 HOST-SUFFIX,qoder.com,AI
 HOST-SUFFIX,qwen.ai,AI
+HOST-SUFFIX,qwen.com,AI
 HOST-SUFFIX,qwenlm.ai,AI
 HOST-SUFFIX,replicate.com,AI
 HOST-SUFFIX,replika.com,AI
@@ -296,6 +305,7 @@ HOST-SUFFIX,stripe.com,AI
 HOST-SUFFIX,sydney.bing.com,AI
 HOST-SUFFIX,synthesia.io,AI
 HOST-SUFFIX,syntx.ai,AI
+HOST-SUFFIX,tabbit.ai,AI
 HOST-SUFFIX,tabnine.com,AI
 HOST-SUFFIX,talkai.info,AI
 HOST-SUFFIX,tapnow.ai,AI
@@ -304,7 +314,9 @@ HOST-SUFFIX,trae.ai,AI
 HOST-SUFFIX,tripo3d.ai,AI
 HOST-SUFFIX,turn.livekit.cloud,AI
 HOST-SUFFIX,typesafe.ai,AI
+HOST-SUFFIX,undetectable.ai,AI
 HOST-SUFFIX,vibes.ai,AI
+HOST-SUFFIX,webchannel-alkalimakersuite-pa.clients.google.com,AI
 HOST-SUFFIX,webchannel-alkalimakersuite-pa.clients6.google.com,AI
 HOST-SUFFIX,windsurf.build,AI
 HOST-SUFFIX,windsurf.com,AI

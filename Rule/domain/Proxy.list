@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/Proxy.list
 # Policy: Proxy
-# Total: 26824
+# Total: 26837
 
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,01.org,Proxy
@@ -4465,6 +4465,7 @@ HOST-SUFFIX,bokepvidz.com,Proxy
 HOST-SUFFIX,boldgrid.com,Proxy
 HOST-SUFFIX,bolehvpn.net,Proxy
 HOST-SUFFIX,bollywoodlife.com,Proxy
+HOST-SUFFIX,bolt.new,Proxy
 HOST-SUFFIX,boltdns.net,Proxy
 HOST-SUFFIX,bondagecomixxx.net,Proxy
 HOST-SUFFIX,bondagesex-xxx.com,Proxy
@@ -10679,6 +10680,8 @@ HOST-SUFFIX,gopetition.com,Proxy
 HOST-SUFFIX,gopivotal.com,Proxy
 HOST-SUFFIX,gopivotal.net,Proxy
 HOST-SUFFIX,goporngate.com,Proxy
+HOST-SUFFIX,goq.co.jp,Proxy
+HOST-SUFFIX,goqsystem.com,Proxy
 HOST-SUFFIX,goragay.com,Proxy
 HOST-SUFFIX,gordonmoore.com,Proxy
 HOST-SUFFIX,goreforum.com,Proxy
@@ -14468,6 +14471,9 @@ HOST-SUFFIX,lordofultima.com,Proxy
 HOST-SUFFIX,lostbetsgames.com,Proxy
 HOST-SUFFIX,lotcrap.com,Proxy
 HOST-SUFFIX,louisvuitton.com,Proxy
+HOST-SUFFIX,lovable.app,Proxy
+HOST-SUFFIX,lovable.dev,Proxy
+HOST-SUFFIX,lovableproject.com,Proxy
 HOST-SUFFIX,lovart.ai,Proxy
 HOST-SUFFIX,love-sextoys.co.uk,Proxy
 HOST-SUFFIX,love4porn.com,Proxy
@@ -20792,6 +20798,7 @@ HOST-SUFFIX,sgspt.buzz,Proxy
 HOST-SUFFIX,sh-xuxingda.com,Proxy
 HOST-SUFFIX,sh83.xyz,Proxy
 HOST-SUFFIX,shadbase.com,Proxy
+HOST-SUFFIX,shadcn.com,Proxy
 HOST-SUFFIX,shadeyouvpn.com,Proxy
 HOST-SUFFIX,shadowcomplex.com,Proxy
 HOST-SUFFIX,shadowlaunch.com,Proxy
@@ -23197,6 +23204,7 @@ HOST-SUFFIX,turbobit.net,Proxy
 HOST-SUFFIX,turbogvideos.com,Proxy
 HOST-SUFFIX,turbohide.com,Proxy
 HOST-SUFFIX,turbopages.org,Proxy
+HOST-SUFFIX,turborepo.dev,Proxy
 HOST-SUFFIX,turborepo.org,Proxy
 HOST-SUFFIX,turbotax.com,Proxy
 HOST-SUFFIX,turkeyblocks.org,Proxy
@@ -23660,6 +23668,9 @@ HOST-SUFFIX,v-av.com,Proxy
 HOST-SUFFIX,v.gd,Proxy
 HOST-SUFFIX,v.ps,Proxy
 HOST-SUFFIX,v.recipes,Proxy
+HOST-SUFFIX,v0.app,Proxy
+HOST-SUFFIX,v0.com,Proxy
+HOST-SUFFIX,v0.dev,Proxy
 HOST-SUFFIX,v2.help,Proxy
 HOST-SUFFIX,v2.hysteria.network,Proxy
 HOST-SUFFIX,v2ex.co,Proxy
@@ -23833,7 +23844,9 @@ HOST-SUFFIX,veporn.com,Proxy
 HOST-SUFFIX,vepornhd.club,Proxy
 HOST-SUFFIX,veporno.net,Proxy
 HOST-SUFFIX,vercel-dns.com,Proxy
+HOST-SUFFIX,vercel-insights.com,Proxy
 HOST-SUFFIX,vercel-status.com,Proxy
+HOST-SUFFIX,vercel-storage.com,Proxy
 HOST-SUFFIX,vercel.app,Proxy
 HOST-SUFFIX,vercel.blog,Proxy
 HOST-SUFFIX,vercel.com,Proxy
