@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-games.list
 # Policy: category-games
-# Total: 1081
+# Total: 1103
 
 HOST-SUFFIX,100classicbooks.com,category-games
 HOST-SUFFIX,123u.com,category-games
@@ -79,6 +79,7 @@ HOST-SUFFIX,anthemthegame.com,category-games
 HOST-SUFFIX,apexlegends.com,category-games
 HOST-SUFFIX,appeeres.com,category-games
 HOST-SUFFIX,arcaea.cn,category-games
+HOST-SUFFIX,arcane.com,category-games
 HOST-SUFFIX,arcraiders.com,category-games
 HOST-SUFFIX,arma3.com,category-games
 HOST-SUFFIX,armaplatform.com,category-games
@@ -90,6 +91,7 @@ HOST-SUFFIX,astral-vector.com,category-games
 HOST-SUFFIX,avatargarenanow-a.akamaihd.net,category-games
 HOST-SUFFIX,awayoutgame.com,category-games
 HOST-SUFFIX,ayudanintendo.com,category-games
+HOST-SUFFIX,bandletale.com,category-games
 HOST-SUFFIX,battle.net,category-games
 HOST-SUFFIX,battlebreakers.com,category-games
 HOST-SUFFIX,battlefield.com,category-games
@@ -180,6 +182,7 @@ HOST-SUFFIX,client-update.queniuqe.com,category-games
 HOST-SUFFIX,cloudsync-prod.s3.amazonaws.com,category-games
 HOST-SUFFIX,cncrivals.com,category-games
 HOST-SUFFIX,commandandconquer.com,category-games
+HOST-SUFFIX,competetft.com,category-games
 HOST-SUFFIX,conquerwithcharacter.com,category-games
 HOST-SUFFIX,convrgencegame.com,category-games
 HOST-SUFFIX,cowlevel.net,category-games
@@ -279,6 +282,7 @@ HOST-SUFFIX,electronicarts.com,category-games
 HOST-SUFFIX,electronicarts.fr,category-games
 HOST-SUFFIX,embark-studios.com,category-games
 HOST-SUFFIX,embark.games,category-games
+HOST-SUFFIX,emea-competitiveops.com,category-games
 HOST-SUFFIX,end-api.shallow.ink,category-games
 HOST-SUFFIX,end.shallow.ink,category-games
 HOST-SUFFIX,enlisted.net,category-games
@@ -368,6 +372,7 @@ HOST-SUFFIX,heroesofdragonage.com,category-games
 HOST-SUFFIX,heroesofthestorm.com,category-games
 HOST-SUFFIX,heroesports.com,category-games
 HOST-SUFFIX,herogame.com,category-games
+HOST-SUFFIX,hextechmayhem.com,category-games
 HOST-SUFFIX,highmoonstudios.com,category-games
 HOST-SUFFIX,historyofdota.com,category-games
 HOST-SUFFIX,historyofdota.net,category-games
@@ -635,6 +640,8 @@ HOST-SUFFIX,playhearthstone.com,category-games
 HOST-SUFFIX,playnintendo.com,category-games
 HOST-SUFFIX,playoverwatch.com,category-games
 HOST-SUFFIX,playparagon.com,category-games
+HOST-SUFFIX,playriftbound.com,category-games
+HOST-SUFFIX,playruneterra.com,category-games
 HOST-SUFFIX,playstation,category-games
 HOST-SUFFIX,playstation.com,category-games
 HOST-SUFFIX,playstation.net,category-games
@@ -698,25 +705,34 @@ HOST-SUFFIX,rbxcdn.com,category-games
 HOST-SUFFIX,rbxinfra.net,category-games
 HOST-SUFFIX,rbxlabs.com,category-games
 HOST-SUFFIX,rbxtrk.com,category-games
+HOST-SUFFIX,rdatasrv.net,category-games
 HOST-SUFFIX,reachthefinals.com,category-games
 HOST-SUFFIX,realityscan.com,category-games
 HOST-SUFFIX,renovacionxboxlive.com,category-games
 HOST-SUFFIX,resella.jp,category-games
 HOST-SUFFIX,resellablue.com,category-games
+HOST-SUFFIX,rgmerch.io,category-games
 HOST-SUFFIX,rgpub.io,category-games
 HOST-SUFFIX,riot-games.com,category-games
+HOST-SUFFIX,riot-store.co.kr,category-games
 HOST-SUFFIX,riot.com,category-games
 HOST-SUFFIX,riot.net,category-games
+HOST-SUFFIX,riotcdn.com,category-games
 HOST-SUFFIX,riotcdn.net,category-games
+HOST-SUFFIX,riotesports.com,category-games
+HOST-SUFFIX,riotesportsdata.com,category-games
 HOST-SUFFIX,riotforgegames.com,category-games
 HOST-SUFFIX,riotgames.co.kr,category-games
 HOST-SUFFIX,riotgames.com,category-games
 HOST-SUFFIX,riotgames.info,category-games
+HOST-SUFFIX,riotgames.io,category-games
 HOST-SUFFIX,riotgames.jp,category-games
 HOST-SUFFIX,riotgames.net,category-games
 HOST-SUFFIX,riotgames.tv,category-games
+HOST-SUFFIX,riotgamespatcher-a.akamaihd.net,category-games
 HOST-SUFFIX,riotpin.com,category-games
 HOST-SUFFIX,riotpoints.com,category-games
+HOST-SUFFIX,riotsports.com,category-games
 HOST-SUFFIX,ro-blox.com,category-games
 HOST-SUFFIX,roadblocks.com,category-games
 HOST-SUFFIX,roblocks.com,category-games
@@ -793,6 +809,7 @@ HOST-SUFFIX,snk-corp.info,category-games
 HOST-SUFFIX,snkesports.com,category-games
 HOST-SUFFIX,snkplaymore.info,category-games
 HOST-SUFFIX,solidstate.com,category-games
+HOST-SUFFIX,songofnunu.com,category-games
 HOST-SUFFIX,sonyentertainmentnetwork.com,category-games
 HOST-SUFFIX,spearhead.kr,category-games
 HOST-SUFFIX,spectator.ppy.sh,category-games
@@ -889,14 +906,17 @@ HOST-SUFFIX,swtor.net,category-games
 HOST-SUFFIX,take2games.com,category-games
 HOST-SUFFIX,tanwan.com,category-games
 HOST-SUFFIX,tarkov.com,category-games
+HOST-SUFFIX,teamfighttactics.com,category-games
 HOST-SUFFIX,teamneedforspeed.com,category-games
 HOST-SUFFIX,tellmewhygame.com,category-games
+HOST-SUFFIX,tellstones.com,category-games
 HOST-SUFFIX,testplus.cn,category-games
 HOST-SUFFIX,tgk-wcaime.wahlap.com,category-games
 HOST-SUFFIX,tgpro.top,category-games
 HOST-SUFFIX,tgprocs.net,category-games
 HOST-SUFFIX,thedreadwolfrises.com,category-games
 HOST-SUFFIX,thelegendarystarfy.com,category-games
+HOST-SUFFIX,themageseeker.com,category-games
 HOST-SUFFIX,themisweeps.com,category-games
 HOST-SUFFIX,thesims.com,category-games
 HOST-SUFFIX,thesims3.com,category-games
@@ -962,6 +982,7 @@ HOST-SUFFIX,unrealtournament.com,category-games
 HOST-SUFFIX,uo.com,category-games
 HOST-SUFFIX,uoherald.com,category-games
 HOST-SUFFIX,uplay.com,category-games
+HOST-SUFFIX,valorantesports.com,category-games
 HOST-SUFFIX,valve.net,category-games
 HOST-SUFFIX,valvesoftware.com,category-games
 HOST-SUFFIX,videos-rockstargames-com.akamaized.net,category-games
@@ -1000,6 +1021,7 @@ HOST-SUFFIX,wiisports.com,category-games
 HOST-SUFFIX,wiisportsresort.com,category-games
 HOST-SUFFIX,wiiugamepad.com,category-games
 HOST-SUFFIX,wiivc.net,category-games
+HOST-SUFFIX,wildriftesports.com,category-games
 HOST-SUFFIX,winegame.net,category-games
 HOST-SUFFIX,wmsj.cn,category-games
 HOST-SUFFIX,wmsjsteam.com,category-games

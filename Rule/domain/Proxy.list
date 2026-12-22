@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/Proxy.list
 # Policy: Proxy
-# Total: 26837
+# Total: 26867
 
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,01.org,Proxy
@@ -2332,6 +2332,7 @@ HOST-SUFFIX,arabysexy.com,Proxy
 HOST-SUFFIX,arabysexy.mobi,Proxy
 HOST-SUFFIX,aranzadi.es,Proxy
 HOST-SUFFIX,arcadewank.com,Proxy
+HOST-SUFFIX,arcane.com,Proxy
 HOST-SUFFIX,arcgis.com,Proxy
 HOST-SUFFIX,arcgisonline.com,Proxy
 HOST-SUFFIX,architectural-cadcam.com,Proxy
@@ -3017,6 +3018,7 @@ HOST-SUFFIX,band.us,Proxy
 HOST-SUFFIX,bandag.cc,Proxy
 HOST-SUFFIX,bandag.com,Proxy
 HOST-SUFFIX,bandcamp.com,Proxy
+HOST-SUFFIX,bandletale.com,Proxy
 HOST-SUFFIX,bandpage.com,Proxy
 HOST-SUFFIX,bandwagonhost.com,Proxy
 HOST-SUFFIX,bang-dream.com,Proxy
@@ -3168,7 +3170,9 @@ HOST-SUFFIX,bdsmtubexxx.com,Proxy
 HOST-SUFFIX,bdsmtv.cc,Proxy
 HOST-SUFFIX,bearteach.com,Proxy
 HOST-SUFFIX,beascoremodel.com,Proxy
+HOST-SUFFIX,beastgames.com,Proxy
 HOST-SUFFIX,beastiegals.com,Proxy
+HOST-SUFFIX,beastphilanthropy.org,Proxy
 HOST-SUFFIX,beastysexlinks.com,Proxy
 HOST-SUFFIX,beastythumbs.com,Proxy
 HOST-SUFFIX,beatbd.com,Proxy
@@ -5985,6 +5989,7 @@ HOST-SUFFIX,comparitech.com,Proxy
 HOST-SUFFIX,compass-system.com,Proxy
 HOST-SUFFIX,compass-systems.com,Proxy
 HOST-SUFFIX,compass.is,Proxy
+HOST-SUFFIX,competetft.com,Proxy
 HOST-SUFFIX,compileheart.com,Proxy
 HOST-SUFFIX,componentkit.org,Proxy
 HOST-SUFFIX,compose-spec.io,Proxy
@@ -7959,6 +7964,7 @@ HOST-SUFFIX,emblstatic.net,Proxy
 HOST-SUFFIX,embs.org,Proxy
 HOST-SUFFIX,emc.com,Proxy
 HOST-SUFFIX,emcs.org,Proxy
+HOST-SUFFIX,emea-competitiveops.com,Proxy
 HOST-SUFFIX,emerald.com,Proxy
 HOST-SUFFIX,emergingsolutions.com,Proxy
 HOST-SUFFIX,emojipedia.org,Proxy
@@ -8873,6 +8879,7 @@ HOST-SUFFIX,feacbook.com,Proxy
 HOST-SUFFIX,feacbooke.com,Proxy
 HOST-SUFFIX,feacebook.com,Proxy
 HOST-SUFFIX,feanonlinear.com,Proxy
+HOST-SUFFIX,feastables.com,Proxy
 HOST-SUFFIX,featurecam.com,Proxy
 HOST-SUFFIX,fecbbok.com,Proxy
 HOST-SUFFIX,fecbooc.com,Proxy
@@ -11320,6 +11327,7 @@ HOST-SUFFIX,hexatronik.com,Proxy
 HOST-SUFFIX,hexdocs.pm,Proxy
 HOST-SUFFIX,hexieshe.com,Proxy
 HOST-SUFFIX,hexieshe.xyz,Proxy
+HOST-SUFFIX,hextechmayhem.com,Proxy
 HOST-SUFFIX,hexxeh.net,Proxy
 HOST-SUFFIX,hey.boo,Proxy
 HOST-SUFFIX,heydoga.com,Proxy
@@ -13921,6 +13929,7 @@ HOST-SUFFIX,kktix.com,Proxy
 HOST-SUFFIX,kktv.com.tw,Proxy
 HOST-SUFFIX,kktv.me,Proxy
 HOST-SUFFIX,klik.me,Proxy
+HOST-SUFFIX,kling.ai,Proxy
 HOST-SUFFIX,kmdhyy.com,Proxy
 HOST-SUFFIX,kmeleonbrowser.org,Proxy
 HOST-SUFFIX,kmff17.com,Proxy
@@ -14543,6 +14552,7 @@ HOST-SUFFIX,luckymobile.ca,Proxy
 HOST-SUFFIX,luckysrv.de,Proxy
 HOST-SUFFIX,ludepress.com,Proxy
 HOST-SUFFIX,lululu.one,Proxy
+HOST-SUFFIX,lunchly.com,Proxy
 HOST-SUFFIX,lunchwithpype.com,Proxy
 HOST-SUFFIX,luoli.info,Proxy
 HOST-SUFFIX,luotihg-tv.buzz,Proxy
@@ -16104,6 +16114,9 @@ HOST-SUFFIX,mr-tireman.jp,Proxy
 HOST-SUFFIX,mradx.net,Proxy
 HOST-SUFFIX,mray.club,Proxy
 HOST-SUFFIX,mrbdsm.com,Proxy
+HOST-SUFFIX,mrbeast.store,Proxy
+HOST-SUFFIX,mrbeastburger.com,Proxy
+HOST-SUFFIX,mrbeastjobs.com,Proxy
 HOST-SUFFIX,mrchewsasianbeaver.com,Proxy
 HOST-SUFFIX,mrcong.com,Proxy
 HOST-SUFFIX,mrdeepfakes.com,Proxy
@@ -18580,6 +18593,8 @@ HOST-SUFFIX,playpcesor.com,Proxy
 HOST-SUFFIX,playporngame.com,Proxy
 HOST-SUFFIX,playporngames.com,Proxy
 HOST-SUFFIX,playpornogames.com,Proxy
+HOST-SUFFIX,playriftbound.com,Proxy
+HOST-SUFFIX,playruneterra.com,Proxy
 HOST-SUFFIX,playsexgames.xxx,Proxy
 HOST-SUFFIX,playsexygame.com,Proxy
 HOST-SUFFIX,playshow.io,Proxy
@@ -19647,6 +19662,7 @@ HOST-SUFFIX,rcinet.ca,Proxy
 HOST-SUFFIX,rcl07.xyz,Proxy
 HOST-SUFFIX,rclon.com,Proxy
 HOST-SUFFIX,rd.com,Proxy
+HOST-SUFFIX,rdatasrv.net,Proxy
 HOST-SUFFIX,rdb.ru,Proxy
 HOST-SUFFIX,rdrom.ru,Proxy
 HOST-SUFFIX,rds-yes.buzz,Proxy
@@ -19884,6 +19900,7 @@ HOST-SUFFIX,rfa.org,Proxy
 HOST-SUFFIX,rferl.org,Proxy
 HOST-SUFFIX,rfi.fr,Proxy
 HOST-SUFFIX,rfi.my,Proxy
+HOST-SUFFIX,rgmerch.io,Proxy
 HOST-SUFFIX,rgpub.io,Proxy
 HOST-SUFFIX,rhodeislandbmw.com,Proxy
 HOST-SUFFIX,rhyw.me,Proxy
@@ -19897,19 +19914,25 @@ HOST-SUFFIX,rimg.com.tw,Proxy
 HOST-SUFFIX,rink.hockeyapp.net,Proxy
 HOST-SUFFIX,rinvdh7.xyz,Proxy
 HOST-SUFFIX,riot-games.com,Proxy
+HOST-SUFFIX,riot-store.co.kr,Proxy
 HOST-SUFFIX,riot.com,Proxy
 HOST-SUFFIX,riot.im,Proxy
 HOST-SUFFIX,riot.net,Proxy
+HOST-SUFFIX,riotcdn.com,Proxy
 HOST-SUFFIX,riotcdn.net,Proxy
+HOST-SUFFIX,riotesports.com,Proxy
+HOST-SUFFIX,riotesportsdata.com,Proxy
 HOST-SUFFIX,riotforgegames.com,Proxy
 HOST-SUFFIX,riotgames.co.kr,Proxy
 HOST-SUFFIX,riotgames.com,Proxy
 HOST-SUFFIX,riotgames.info,Proxy
+HOST-SUFFIX,riotgames.io,Proxy
 HOST-SUFFIX,riotgames.jp,Proxy
 HOST-SUFFIX,riotgames.net,Proxy
 HOST-SUFFIX,riotgames.tv,Proxy
 HOST-SUFFIX,riotpin.com,Proxy
 HOST-SUFFIX,riotpoints.com,Proxy
+HOST-SUFFIX,riotsports.com,Proxy
 HOST-SUFFIX,ripple.com,Proxy
 HOST-SUFFIX,riseup.net,Proxy
 HOST-SUFFIX,risextube.com,Proxy
@@ -21319,6 +21342,7 @@ HOST-SUFFIX,somee.com,Proxy
 HOST-SUFFIX,sonematic.net,Proxy
 HOST-SUFFIX,sonemic.com,Proxy
 HOST-SUFFIX,songjianjun.com,Proxy
+HOST-SUFFIX,songofnunu.com,Proxy
 HOST-SUFFIX,sonorousporn.com,Proxy
 HOST-SUFFIX,sony,Proxy
 HOST-SUFFIX,sony-africa.com,Proxy
@@ -22264,6 +22288,7 @@ HOST-SUFFIX,tdev.by,Proxy
 HOST-SUFFIX,teacherfucksteens.com,Proxy
 HOST-SUFFIX,teachmyass.com,Proxy
 HOST-SUFFIX,teachparentstech.org,Proxy
+HOST-SUFFIX,teamfighttactics.com,Proxy
 HOST-SUFFIX,teamneedforspeed.com,Proxy
 HOST-SUFFIX,teamskeet.com,Proxy
 HOST-SUFFIX,teamspeak-services.com,Proxy
@@ -22357,6 +22382,7 @@ HOST-SUFFIX,telex.cc,Proxy
 HOST-SUFFIX,tellapart.com,Proxy
 HOST-SUFFIX,tellme.pw,Proxy
 HOST-SUFFIX,tellmewhygame.com,Proxy
+HOST-SUFFIX,tellstones.com,Proxy
 HOST-SUFFIX,temetube.xyz,Proxy
 HOST-SUFFIX,temp-mail.org,Proxy
 HOST-SUFFIX,templatemonster.com,Proxy
@@ -22516,6 +22542,7 @@ HOST-SUFFIX,thelancet.com,Proxy
 HOST-SUFFIX,theleakbay.com,Proxy
 HOST-SUFFIX,thelegendarystarfy.com,Proxy
 HOST-SUFFIX,thelittleslush.com,Proxy
+HOST-SUFFIX,themageseeker.com,Proxy
 HOST-SUFFIX,theman.in,Proxy
 HOST-SUFFIX,themarvelexperiencetour.com,Proxy
 HOST-SUFFIX,themathsfactor.com,Proxy
@@ -22523,6 +22550,7 @@ HOST-SUFFIX,themeforest.net,Proxy
 HOST-SUFFIX,themercury.com.au,Proxy
 HOST-SUFFIX,themessengeradelaide.com.au,Proxy
 HOST-SUFFIX,themilfmovies.com,Proxy
+HOST-SUFFIX,themostdangerousgames.com,Proxy
 HOST-SUFFIX,themoviedb.org,Proxy
 HOST-SUFFIX,thenationalpulse.com,Proxy
 HOST-SUFFIX,thenewgirlspooping.com,Proxy
@@ -23693,6 +23721,7 @@ HOST-SUFFIX,vagrantcloud.com,Proxy
 HOST-SUFFIX,vagrantup.com,Proxy
 HOST-SUFFIX,valeursactuelles.com,Proxy
 HOST-SUFFIX,valor.com.br,Proxy
+HOST-SUFFIX,valorantesports.com,Proxy
 HOST-SUFFIX,valoreconomico.com.br,Proxy
 HOST-SUFFIX,valorinveste.com,Proxy
 HOST-SUFFIX,valorinveste.com.br,Proxy
@@ -25086,6 +25115,7 @@ HOST-SUFFIX,wildeberies.ru,Proxy
 HOST-SUFFIX,wildeberris.ru,Proxy
 HOST-SUFFIX,wildfanny.com,Proxy
 HOST-SUFFIX,wildfreevideos.com,Proxy
+HOST-SUFFIX,wildriftesports.com,Proxy
 HOST-SUFFIX,wildxxxhardcore.com,Proxy
 HOST-SUFFIX,wiley.com,Proxy
 HOST-SUFFIX,wiliberes.ru,Proxy
