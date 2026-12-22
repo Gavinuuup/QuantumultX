@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/Proxy.list
 # Policy: Proxy
-# Total: 26867
+# Total: 26868
 
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,01.org,Proxy
@@ -24407,6 +24407,7 @@ HOST-SUFFIX,vodafoneziggo.nl,Proxy
 HOST-SUFFIX,voicettank.org,Proxy
 HOST-SUFFIX,vokevr.com,Proxy
 HOST-SUFFIX,vol.moe,Proxy
+HOST-SUFFIX,volna.top,Proxy
 HOST-SUFFIX,volvo,Proxy
 HOST-SUFFIX,volvo-truck.nl,Proxy
 HOST-SUFFIX,volvo.ca,Proxy
