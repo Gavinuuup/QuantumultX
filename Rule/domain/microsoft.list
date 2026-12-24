@@ -1,8 +1,9 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/microsoft.list
 # Policy: microsoft
-# Total: 758
+# Total: 713
 
 HOST-SUFFIX,1drv.com,microsoft
+HOST-SUFFIX,1drv.ms,microsoft
 HOST-SUFFIX,21vbc.com,microsoft
 HOST-SUFFIX,21vbluecloud.com,microsoft
 HOST-SUFFIX,21vbluecloud.net,microsoft
@@ -25,7 +26,6 @@ HOST-SUFFIX,asp.net,microsoft
 HOST-SUFFIX,aspnetcdn.com,microsoft
 HOST-SUFFIX,atom.io,microsoft
 HOST-SUFFIX,aurora-customization-usw2.lithium.com,microsoft
-HOST-SUFFIX,az764295.vo.msecnd.net,microsoft
 HOST-SUFFIX,azchcdna.com,microsoft
 HOST-SUFFIX,azchcdnb.com,microsoft
 HOST-SUFFIX,azchcdnc.com,microsoft
@@ -82,7 +82,6 @@ HOST-SUFFIX,azure-sphere.com,microsoft
 HOST-SUFFIX,azure-test.net,microsoft
 HOST-SUFFIX,azure.cn,microsoft
 HOST-SUFFIX,azure.com,microsoft
-HOST-SUFFIX,azure.microsoft.com,microsoft
 HOST-SUFFIX,azure.net,microsoft
 HOST-SUFFIX,azurecomcdn.net,microsoft
 HOST-SUFFIX,azurecomm.net,microsoft
@@ -109,7 +108,6 @@ HOST-SUFFIX,azureiotcentral.com,microsoft
 HOST-SUFFIX,azureiotsolutions.com,microsoft
 HOST-SUFFIX,azureiotsuite.cn,microsoft
 HOST-SUFFIX,azureiotsuite.com,microsoft
-HOST-SUFFIX,azuremarketplace.microsoft.com,microsoft
 HOST-SUFFIX,azuremigrate.download.prss.microsoft.com,microsoft
 HOST-SUFFIX,azuremigratetest.download.prss.microsoft.com,microsoft
 HOST-SUFFIX,azuremresolver.cn,microsoft
@@ -144,7 +142,6 @@ HOST-SUFFIX,bingapis.com,microsoft
 HOST-SUFFIX,bingapistatistics.com,microsoft
 HOST-SUFFIX,bingparachute.com,microsoft
 HOST-SUFFIX,bingsandbox.com,microsoft
-HOST-SUFFIX,bingsettingssearch.trafficmanager.net,microsoft
 HOST-SUFFIX,bingstatic.com,microsoft
 HOST-SUFFIX,bingvisualsearch.com,microsoft
 HOST-SUFFIX,bingworld.com,microsoft
@@ -160,7 +157,6 @@ HOST-SUFFIX,brazilpartneruniversity.com,microsoft
 HOST-SUFFIX,breakdown.me,microsoft
 HOST-SUFFIX,browser.events.data.msn.cn,microsoft
 HOST-SUFFIX,browser.events.data.msn.com,microsoft
-HOST-SUFFIX,builds.dotnet.microsoft.com,microsoft
 HOST-SUFFIX,c-msedge.net,microsoft
 HOST-SUFFIX,cafe.github.com,microsoft
 HOST-SUFFIX,callersbane.com,microsoft
@@ -184,18 +180,14 @@ HOST-SUFFIX,codethemicrobit.com,microsoft
 HOST-SUFFIX,collaborate.download.prss.microsoft.com,microsoft
 HOST-SUFFIX,collaborateppe.download.prss.microsoft.com,microsoft
 HOST-SUFFIX,collector.github.com,microsoft
-HOST-SUFFIX,copilot-proxy.githubusercontent.com,microsoft
 HOST-SUFFIX,copilot-stg.com,microsoft
 HOST-SUFFIX,copilot-telemetry-service.githubusercontent.com,microsoft
 HOST-SUFFIX,copilot-telemetry.githubusercontent.com,microsoft
-HOST-SUFFIX,copilot-workspace.githubnext.com,microsoft
 HOST-SUFFIX,copilot.com,microsoft
-HOST-SUFFIX,copilotprodattachments.blob.core.windows.net,microsoft
 HOST-SUFFIX,cortanaanalytics.com,microsoft
 HOST-SUFFIX,cortanaskills.com,microsoft
 HOST-SUFFIX,cosmosdb.info,microsoft
 HOST-SUFFIX,cosmosdb.net,microsoft
-HOST-SUFFIX,crl.microsoft.com,microsoft
 HOST-SUFFIX,crmdynint-gcc.com,microsoft
 HOST-SUFFIX,crmdynint.com,microsoft
 HOST-SUFFIX,crossborderexpansion.com,microsoft
@@ -204,7 +196,6 @@ HOST-SUFFIX,data.microsoft.com,microsoft
 HOST-SUFFIX,dc.applicationinsights.azure.com,microsoft
 HOST-SUFFIX,dc.services.visualstudio.com,microsoft
 HOST-SUFFIX,dcg.microsoft.com,microsoft
-HOST-SUFFIX,default.exp-tas.com,microsoft
 HOST-SUFFIX,dependabot.com,microsoft
 HOST-SUFFIX,developer.microsoft.com,microsoft
 HOST-SUFFIX,devopsassessment.net,microsoft
@@ -215,13 +206,11 @@ HOST-SUFFIX,dl.delivery.mp.microsoft.com,microsoft
 HOST-SUFFIX,docs.com,microsoft
 HOST-SUFFIX,doom.com,microsoft
 HOST-SUFFIX,dot.net,microsoft
-HOST-SUFFIX,dotnetcli.trafficmanager.net,microsoft
 HOST-SUFFIX,download.microsoft.com,microsoft
 HOST-SUFFIX,download.visualstudio.microsoft.com,microsoft
 HOST-SUFFIX,download.windowsupdate.com,microsoft
 HOST-SUFFIX,dreamspark.download.prss.microsoft.com,microsoft
 HOST-SUFFIX,dreamsparkuat.download.prss.microsoft.com,microsoft
-HOST-SUFFIX,dtlgalleryint.cloudapp.net,microsoft
 HOST-SUFFIX,dynamics.cn,microsoft
 HOST-SUFFIX,dynamics.com,microsoft
 HOST-SUFFIX,efproject.net,microsoft
@@ -315,7 +304,6 @@ HOST-SUFFIX,live.eu,microsoft
 HOST-SUFFIX,live.net,microsoft
 HOST-SUFFIX,livefilestore.com,microsoft
 HOST-SUFFIX,livingyourambition.com,microsoft
-HOST-SUFFIX,location.microsoft.com,microsoft
 HOST-SUFFIX,lync.cn,microsoft
 HOST-SUFFIX,m12.vc,microsoft
 HOST-SUFFIX,makecode.org,microsoft
@@ -476,7 +464,6 @@ HOST-SUFFIX,msauth.net,microsoft
 HOST-SUFFIX,msauthimages.cn,microsoft
 HOST-SUFFIX,mschallenge2018.com,microsoft
 HOST-SUFFIX,mschcdn.com,microsoft
-HOST-SUFFIX,mscrl.microsoft.com,microsoft
 HOST-SUFFIX,msdn.com,microsoft
 HOST-SUFFIX,msdn.download.prss.microsoft.com,microsoft
 HOST-SUFFIX,msdprod-ad.download.prss.microsoft.com,microsoft
@@ -535,7 +522,6 @@ HOST-SUFFIX,o365files.cn,microsoft
 HOST-SUFFIX,o365weve-dev.com,microsoft
 HOST-SUFFIX,o365weve-ppe.com,microsoft
 HOST-SUFFIX,o365weve.com,microsoft
-HOST-SUFFIX,ocsp.microsoft.com,microsoft
 HOST-SUFFIX,octocaptcha.com,microsoft
 HOST-SUFFIX,oemsoc.download.prss.microsoft.com,microsoft
 HOST-SUFFIX,oemsocuat.download.prss.microsoft.com,microsoft
@@ -553,12 +539,14 @@ HOST-SUFFIX,officemkt.download.prss.microsoft.com,microsoft
 HOST-SUFFIX,officemktuat.download.prss.microsoft.com,microsoft
 HOST-SUFFIX,officeplus.cn,microsoft
 HOST-SUFFIX,officewebapps.cn,microsoft
-HOST-SUFFIX,onedrive,microsoft
+HOST-SUFFIX,onedrive.co,microsoft
+HOST-SUFFIX,onedrive.co.uk,microsoft
 HOST-SUFFIX,onedrive.com,microsoft
-HOST-SUFFIX,onedriveupdater,microsoft
+HOST-SUFFIX,onedrive.eu,microsoft
+HOST-SUFFIX,onedrive.net,microsoft
+HOST-SUFFIX,onedrive.org,microsoft
 HOST-SUFFIX,onenote.com,microsoft
 HOST-SUFFIX,onenote.net,microsoft
-HOST-SUFFIX,oneocsp.microsoft.com,microsoft
 HOST-SUFFIX,onestore.ms,microsoft
 HOST-SUFFIX,onmschina.cn,microsoft
 HOST-SUFFIX,opensource.guide,microsoft
@@ -569,13 +557,11 @@ HOST-SUFFIX,osrelease.download.prss.microsoft.com,microsoft
 HOST-SUFFIX,outingsapp.com,microsoft
 HOST-SUFFIX,outlook.cn,microsoft
 HOST-SUFFIX,outlook.com,microsoft
-HOST-SUFFIX,packages.microsoft.com,microsoft
 HOST-SUFFIX,passport.net,microsoft
 HOST-SUFFIX,pbiwebcontent.cn,microsoft
 HOST-SUFFIX,pixapp.net,microsoft
 HOST-SUFFIX,playfab.com,microsoft
 HOST-SUFFIX,playfabapi.com,microsoft
-HOST-SUFFIX,poshtestgallery.cloudapp.net,microsoft
 HOST-SUFFIX,poshtestgallery.com,microsoft
 HOST-SUFFIX,powerapps.cn,microsoft
 HOST-SUFFIX,powerappscdn.net,microsoft
@@ -585,32 +571,8 @@ HOST-SUFFIX,powerautomate.com,microsoft
 HOST-SUFFIX,powerbi.cn,microsoft
 HOST-SUFFIX,powerbi.com,microsoft
 HOST-SUFFIX,powershellgallery.com,microsoft
-HOST-SUFFIX,prodforza.blob.core.windows.net,microsoft
-HOST-SUFFIX,production-copilot-host-westus.webpubsub.azure.com,microsoft
-HOST-SUFFIX,productionresultssa0.blob.core.windows.net,microsoft
-HOST-SUFFIX,productionresultssa1.blob.core.windows.net,microsoft
-HOST-SUFFIX,productionresultssa10.blob.core.windows.net,microsoft
-HOST-SUFFIX,productionresultssa11.blob.core.windows.net,microsoft
-HOST-SUFFIX,productionresultssa12.blob.core.windows.net,microsoft
-HOST-SUFFIX,productionresultssa13.blob.core.windows.net,microsoft
-HOST-SUFFIX,productionresultssa14.blob.core.windows.net,microsoft
-HOST-SUFFIX,productionresultssa15.blob.core.windows.net,microsoft
-HOST-SUFFIX,productionresultssa16.blob.core.windows.net,microsoft
-HOST-SUFFIX,productionresultssa17.blob.core.windows.net,microsoft
-HOST-SUFFIX,productionresultssa18.blob.core.windows.net,microsoft
-HOST-SUFFIX,productionresultssa19.blob.core.windows.net,microsoft
-HOST-SUFFIX,productionresultssa2.blob.core.windows.net,microsoft
-HOST-SUFFIX,productionresultssa3.blob.core.windows.net,microsoft
-HOST-SUFFIX,productionresultssa4.blob.core.windows.net,microsoft
-HOST-SUFFIX,productionresultssa5.blob.core.windows.net,microsoft
-HOST-SUFFIX,productionresultssa6.blob.core.windows.net,microsoft
-HOST-SUFFIX,productionresultssa7.blob.core.windows.net,microsoft
-HOST-SUFFIX,productionresultssa8.blob.core.windows.net,microsoft
-HOST-SUFFIX,productionresultssa9.blob.core.windows.net,microsoft
 HOST-SUFFIX,projectmurphy.net,microsoft
 HOST-SUFFIX,projectsangam.com,microsoft
-HOST-SUFFIX,psg-int-centralus.cloudapp.net,microsoft
-HOST-SUFFIX,psg-int-eastus.cloudapp.net,microsoft
 HOST-SUFFIX,pwabuilder.com,microsoft
 HOST-SUFFIX,pxt.io,microsoft
 HOST-SUFFIX,r.bing.com,microsoft
@@ -650,7 +612,6 @@ HOST-SUFFIX,sovcloud-static.cn,microsoft
 HOST-SUFFIX,sovcloud-usercontent.cn,microsoft
 HOST-SUFFIX,sovcloud.cn,microsoft
 HOST-SUFFIX,spo-msedge.net,microsoft
-HOST-SUFFIX,spoprod-a.akamaihd.net,microsoft
 HOST-SUFFIX,sprinklesapp.com,microsoft
 HOST-SUFFIX,sqlserveronlinux.com,microsoft
 HOST-SUFFIX,staffhub.ms,microsoft
@@ -663,7 +624,6 @@ HOST-SUFFIX,storecorefulfillment.download.prss.microsoft.com,microsoft
 HOST-SUFFIX,storeedge.microsoft.com,microsoft
 HOST-SUFFIX,storeedgefd.dsx.mp.microsoft.com,microsoft
 HOST-SUFFIX,successwithteams.com,microsoft
-HOST-SUFFIX,sundry-star-net-geo.trafficmanager.net,microsoft
 HOST-SUFFIX,surface.com,microsoft
 HOST-SUFFIX,surface.download.prss.microsoft.com,microsoft
 HOST-SUFFIX,surface.downloads.prss.microsoft.com,microsoft
@@ -704,14 +664,10 @@ HOST-SUFFIX,volic.download.prss.microsoft.com,microsoft
 HOST-SUFFIX,vsallin.net,microsoft
 HOST-SUFFIX,vsassets.io,microsoft
 HOST-SUFFIX,vscode-cdn.net,microsoft
-HOST-SUFFIX,vscode-sync-insiders.trafficmanager.net,microsoft
-HOST-SUFFIX,vscode-sync.trafficmanager.net,microsoft
 HOST-SUFFIX,vscode-unpkg.net,microsoft
 HOST-SUFFIX,vscode-webview.net,microsoft
-HOST-SUFFIX,vscode.blob.core.windows.net,microsoft
 HOST-SUFFIX,vscode.dev,microsoft
 HOST-SUFFIX,vscode.download.prss.microsoft.com,microsoft
-HOST-SUFFIX,vscode.search.windows.net,microsoft
 HOST-SUFFIX,vscodeedu.app,microsoft
 HOST-SUFFIX,vscodeedu.com,microsoft
 HOST-SUFFIX,vsmarketplacebadge.apphb.com,microsoft
@@ -736,7 +692,6 @@ HOST-SUFFIX,windowssearch.com,microsoft
 HOST-SUFFIX,windowsupdate.com,microsoft
 HOST-SUFFIX,winhec.com,microsoft
 HOST-SUFFIX,winhec.net,microsoft
-HOST-SUFFIX,www.microsoft.com,microsoft
 HOST-SUFFIX,xamarin.com,microsoft
 HOST-SUFFIX,xbox,microsoft
 HOST-SUFFIX,xbox.co,microsoft

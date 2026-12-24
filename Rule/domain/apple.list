@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/apple.list
 # Policy: apple
-# Total: 1672
+# Total: 1667
 
 HOST-SUFFIX,100beatscheap.com,apple
 HOST-SUFFIX,12diasdepresentesdeitunes.com,apple
@@ -120,7 +120,6 @@ HOST-SUFFIX,apple-store.net,apple
 HOST-SUFFIX,apple-store.wang,apple
 HOST-SUFFIX,apple-studies.com,apple
 HOST-SUFFIX,apple-support.akadns.net,apple
-HOST-SUFFIX,apple-tv-plus-press.apple.com,apple
 HOST-SUFFIX,apple-usa.net,apple
 HOST-SUFFIX,apple-watch.com.ru,apple
 HOST-SUFFIX,apple.ae,apple
@@ -1031,8 +1030,6 @@ HOST-SUFFIX,hellokittybeats.com,apple
 HOST-SUFFIX,hf-iphone.com,apple
 HOST-SUFFIX,highbolt.net,apple
 HOST-SUFFIX,highdefinitionbeatsbydre.com,apple
-HOST-SUFFIX,hls-amt.itunes.apple.com,apple
-HOST-SUFFIX,hls.itunes.apple.com,apple
 HOST-SUFFIX,homepod.cn,apple
 HOST-SUFFIX,hopstop.tv,apple
 HOST-SUFFIX,hotbeatsonsale.com,apple
@@ -1620,7 +1617,6 @@ HOST-SUFFIX,touchid.wang,apple
 HOST-SUFFIX,tracking-location.com,apple
 HOST-SUFFIX,truedepth3d.com,apple
 HOST-SUFFIX,tryrating.com,apple
-HOST-SUFFIX,tv.applemusic.com,apple
 HOST-SUFFIX,tvappstore.net,apple
 HOST-SUFFIX,ubnw.net,apple
 HOST-SUFFIX,ukipad.com,apple
@@ -1630,7 +1626,6 @@ HOST-SUFFIX,updates-http.cdn-apple.com.akadns.net,apple
 HOST-SUFFIX,updates.cdn-apple.com,apple
 HOST-SUFFIX,upp.itunes.apple.com,apple
 HOST-SUFFIX,usa-beatsbydreheadphonesonsale.net,apple
-HOST-SUFFIX,uts-api.itunes.apple.com,apple
 HOST-SUFFIX,valid.apple.com,apple
 HOST-SUFFIX,valid.origin-apple.com.akadns.net,apple
 HOST-SUFFIX,vip-beats.com,apple
