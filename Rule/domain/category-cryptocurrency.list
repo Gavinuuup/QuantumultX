@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-cryptocurrency.list
 # Policy: category-cryptocurrency
-# Total: 247
+# Total: 248
 
 HOST-SUFFIX,1inch.io,category-cryptocurrency
 HOST-SUFFIX,aave.com,category-cryptocurrency
@@ -23,6 +23,7 @@ HOST-SUFFIX,binance.us,category-cryptocurrency
 HOST-SUFFIX,binance.vision,category-cryptocurrency
 HOST-SUFFIX,binanceapi.com,category-cryptocurrency
 HOST-SUFFIX,binancecnt.com,category-cryptocurrency
+HOST-SUFFIX,binancefuture.com,category-cryptocurrency
 HOST-SUFFIX,binanceru.net,category-cryptocurrency
 HOST-SUFFIX,binancezh.be,category-cryptocurrency
 HOST-SUFFIX,binancezh.biz,category-cryptocurrency
