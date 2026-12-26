@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/Proxy.list
 # Policy: Proxy
-# Total: 26946
+# Total: 26947
 
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,01.org,Proxy
@@ -24999,6 +24999,7 @@ HOST-SUFFIX,welcomix.com,Proxy
 HOST-SUFFIX,weldberies.ru,Proxy
 HOST-SUFFIX,weldberres.ru,Proxy
 HOST-SUFFIX,weldberric.ru,Proxy
+HOST-SUFFIX,welib.gl,Proxy
 HOST-SUFFIX,wellberes.ru,Proxy
 HOST-SUFFIX,wellberies.ru,Proxy
 HOST-SUFFIX,wellfuckedwife.com,Proxy
