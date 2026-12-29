@@ -1,11 +1,12 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/youtube.list
 # Policy: youtube
-# Total: 179
+# Total: 194
 
 HOST-SUFFIX,ads.youtube.com,youtube
 HOST-SUFFIX,ggpht.cn,youtube
 HOST-SUFFIX,ggpht.com,youtube
 HOST-SUFFIX,googlevideo.com,youtube
+HOST-SUFFIX,jnn-pa.googleapis.com,youtube
 HOST-SUFFIX,wide-youtube.l.google.com,youtube
 HOST-SUFFIX,withyoutube.com,youtube
 HOST-SUFFIX,youtu.be,youtube
@@ -36,11 +37,16 @@ HOST-SUFFIX,youtube.co.hu,youtube
 HOST-SUFFIX,youtube.co.id,youtube
 HOST-SUFFIX,youtube.co.il,youtube
 HOST-SUFFIX,youtube.co.in,youtube
+HOST-SUFFIX,youtube.co.it,youtube
 HOST-SUFFIX,youtube.co.jp,youtube
 HOST-SUFFIX,youtube.co.ke,youtube
 HOST-SUFFIX,youtube.co.kr,youtube
 HOST-SUFFIX,youtube.co.ma,youtube
+HOST-SUFFIX,youtube.co.me,youtube
+HOST-SUFFIX,youtube.co.ni,youtube
+HOST-SUFFIX,youtube.co.nl,youtube
 HOST-SUFFIX,youtube.co.nz,youtube
+HOST-SUFFIX,youtube.co.rs,youtube
 HOST-SUFFIX,youtube.co.th,youtube
 HOST-SUFFIX,youtube.co.tz,youtube
 HOST-SUFFIX,youtube.co.ug,youtube
@@ -58,6 +64,7 @@ HOST-SUFFIX,youtube.com.bo,youtube
 HOST-SUFFIX,youtube.com.br,youtube
 HOST-SUFFIX,youtube.com.by,youtube
 HOST-SUFFIX,youtube.com.co,youtube
+HOST-SUFFIX,youtube.com.cy,youtube
 HOST-SUFFIX,youtube.com.do,youtube
 HOST-SUFFIX,youtube.com.ec,youtube
 HOST-SUFFIX,youtube.com.ee,youtube
@@ -71,6 +78,7 @@ HOST-SUFFIX,youtube.com.hn,youtube
 HOST-SUFFIX,youtube.com.hr,youtube
 HOST-SUFFIX,youtube.com.jm,youtube
 HOST-SUFFIX,youtube.com.jo,youtube
+HOST-SUFFIX,youtube.com.kh,youtube
 HOST-SUFFIX,youtube.com.kw,youtube
 HOST-SUFFIX,youtube.com.lb,youtube
 HOST-SUFFIX,youtube.com.lv,youtube
@@ -103,6 +111,7 @@ HOST-SUFFIX,youtube.cr,youtube
 HOST-SUFFIX,youtube.cz,youtube
 HOST-SUFFIX,youtube.de,youtube
 HOST-SUFFIX,youtube.dk,youtube
+HOST-SUFFIX,youtube.ec,youtube
 HOST-SUFFIX,youtube.ee,youtube
 HOST-SUFFIX,youtube.es,youtube
 HOST-SUFFIX,youtube.fi,youtube
@@ -112,8 +121,10 @@ HOST-SUFFIX,youtube.googleapis.com,youtube
 HOST-SUFFIX,youtube.gr,youtube
 HOST-SUFFIX,youtube.gt,youtube
 HOST-SUFFIX,youtube.hk,youtube
+HOST-SUFFIX,youtube.hn,youtube
 HOST-SUFFIX,youtube.hr,youtube
 HOST-SUFFIX,youtube.hu,youtube
+HOST-SUFFIX,youtube.id,youtube
 HOST-SUFFIX,youtube.ie,youtube
 HOST-SUFFIX,youtube.in,youtube
 HOST-SUFFIX,youtube.iq,youtube
@@ -124,6 +135,7 @@ HOST-SUFFIX,youtube.jp,youtube
 HOST-SUFFIX,youtube.kr,youtube
 HOST-SUFFIX,youtube.kz,youtube
 HOST-SUFFIX,youtube.la,youtube
+HOST-SUFFIX,youtube.li,youtube
 HOST-SUFFIX,youtube.lk,youtube
 HOST-SUFFIX,youtube.lt,youtube
 HOST-SUFFIX,youtube.lu,youtube
@@ -165,6 +177,7 @@ HOST-SUFFIX,youtube.ua,youtube
 HOST-SUFFIX,youtube.ug,youtube
 HOST-SUFFIX,youtube.uy,youtube
 HOST-SUFFIX,youtube.vn,youtube
+HOST-SUFFIX,youtubebrandcast.com,youtube
 HOST-SUFFIX,youtubeeducation.com,youtube
 HOST-SUFFIX,youtubeembeddedplayer.googleapis.com,youtube
 HOST-SUFFIX,youtubefanfest.com,youtube
@@ -178,6 +191,8 @@ HOST-SUFFIX,youtubego.in,youtube
 HOST-SUFFIX,youtubei.googleapis.com,youtube
 HOST-SUFFIX,youtubekids.com,youtube
 HOST-SUFFIX,youtubemobilesupport.com,youtube
+HOST-SUFFIX,youtubemusic.com,youtube
+HOST-SUFFIX,youtubetv.com,youtube
 HOST-SUFFIX,yt.be,youtube
 HOST-SUFFIX,yt3.googleusercontent.com,youtube
 HOST-SUFFIX,ytimg.com,youtube

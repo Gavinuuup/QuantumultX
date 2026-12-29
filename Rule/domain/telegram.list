@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/telegram.list
 # Policy: telegram
-# Total: 21
+# Total: 22
 
 HOST-SUFFIX,cdn-telegram.org,telegram
 HOST-SUFFIX,comments.app,telegram
@@ -8,6 +8,7 @@ HOST-SUFFIX,contest.com,telegram
 HOST-SUFFIX,fragment.com,telegram
 HOST-SUFFIX,graph.org,telegram
 HOST-SUFFIX,quiz.directory,telegram
+HOST-SUFFIX,stel.com,telegram
 HOST-SUFFIX,t.me,telegram
 HOST-SUFFIX,tdesktop.com,telegram
 HOST-SUFFIX,telega.one,telegram

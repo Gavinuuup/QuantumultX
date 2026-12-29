@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-social-media-!cn.list
 # Policy: category-social-media-!cn
-# Total: 625
+# Total: 626
 
 HOST-SUFFIX,9ineverse.com,category-social-media-!cn
 HOST-SUFFIX,aboutfacebook.com,category-social-media-!cn
@@ -511,6 +511,7 @@ HOST-SUFFIX,myfbfans.com,category-social-media-!cn
 HOST-SUFFIX,newsfeed.com,category-social-media-!cn
 HOST-SUFFIX,nextstop.com,category-social-media-!cn
 HOST-SUFFIX,nijimiss.moe,category-social-media-!cn
+HOST-SUFFIX,o30969.ingest.us.sentry.io,category-social-media-!cn
 HOST-SUFFIX,odkl.ru,category-social-media-!cn
 HOST-SUFFIX,odnoklasniki.by,category-social-media-!cn
 HOST-SUFFIX,odnoklasniki.ua,category-social-media-!cn

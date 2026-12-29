@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/apple.list
 # Policy: apple
-# Total: 1667
+# Total: 1668
 
 HOST-SUFFIX,100beatscheap.com,apple
 HOST-SUFFIX,12diasdepresentesdeitunes.com,apple
@@ -887,6 +887,7 @@ HOST-SUFFIX,desktopmovie.org,apple
 HOST-SUFFIX,desktopmovies.net,apple
 HOST-SUFFIX,desktopmovies.org,apple
 HOST-SUFFIX,developer-advisor.com,apple
+HOST-SUFFIX,device-config.pcms.apple.com,apple
 HOST-SUFFIX,device-manager.us,apple
 HOST-SUFFIX,devimages-cdn.apple.com,apple
 HOST-SUFFIX,devstreaming-cdn.apple.com,apple
