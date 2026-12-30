@@ -1,7 +1,11 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/tiktok.list
 # Policy: tiktok
-# Total: 40
+# Total: 44
 
+HOST-SUFFIX,ads-api.tiktok.com,tiktok
+HOST-SUFFIX,ads-sg.tiktok.com,tiktok
+HOST-SUFFIX,ads.tiktok.com,tiktok
+HOST-SUFFIX,analytics-sg.tiktok.com,tiktok
 HOST-SUFFIX,analytics.tiktok.com,tiktok
 HOST-SUFFIX,bytedapm.com,tiktok
 HOST-SUFFIX,muscdn.com,tiktok

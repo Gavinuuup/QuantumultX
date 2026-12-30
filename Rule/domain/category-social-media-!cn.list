@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-social-media-!cn.list
 # Policy: category-social-media-!cn
-# Total: 626
+# Total: 629
 
 HOST-SUFFIX,9ineverse.com,category-social-media-!cn
 HOST-SUFFIX,aboutfacebook.com,category-social-media-!cn
@@ -13,6 +13,7 @@ HOST-SUFFIX,acheterdesfollowersinstagram.com,category-social-media-!cn
 HOST-SUFFIX,acheterfollowersinstagram.com,category-social-media-!cn
 HOST-SUFFIX,adblogger.vk.com,category-social-media-!cn
 HOST-SUFFIX,adblogger.vk.ru,category-social-media-!cn
+HOST-SUFFIX,ads-api.twitter.com,category-social-media-!cn
 HOST-SUFFIX,ads-twitter.com,category-social-media-!cn
 HOST-SUFFIX,ads.vk.com,category-social-media-!cn
 HOST-SUFFIX,ads.vk.ru,category-social-media-!cn
@@ -20,6 +21,7 @@ HOST-SUFFIX,adv.vk.com,category-social-media-!cn
 HOST-SUFFIX,adv.vk.ru,category-social-media-!cn
 HOST-SUFFIX,advancediddetection.com,category-social-media-!cn
 HOST-SUFFIX,advk.vk.ru,category-social-media-!cn
+HOST-SUFFIX,alive.bar,category-social-media-!cn
 HOST-SUFFIX,analytics.facebook.com,category-social-media-!cn
 HOST-SUFFIX,analytics.vk.com,category-social-media-!cn
 HOST-SUFFIX,analytics.vk.ru,category-social-media-!cn
@@ -580,6 +582,7 @@ HOST-SUFFIX,twttr.net,category-social-media-!cn
 HOST-SUFFIX,twvid.com,category-social-media-!cn
 HOST-SUFFIX,userapi.com,category-social-media-!cn
 HOST-SUFFIX,userapi.ru,category-social-media-!cn
+HOST-SUFFIX,utopia.cool,category-social-media-!cn
 HOST-SUFFIX,viewpointsfromfacebook.com,category-social-media-!cn
 HOST-SUFFIX,vine.co,category-social-media-!cn
 HOST-SUFFIX,vk-analytics.ru,category-social-media-!cn

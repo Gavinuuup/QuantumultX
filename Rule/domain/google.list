@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/google.list
 # Policy: google
-# Total: 957
+# Total: 958
 
 HOST-SUFFIX,0emm.com,google
 HOST-SUFFIX,1e100.net,google
@@ -301,6 +301,7 @@ HOST-SUFFIX,google-ohttp-relay-safebrowsing.fastly-edge.com,google
 HOST-SUFFIX,google-syndication.com,google
 HOST-SUFFIX,google.ad,google
 HOST-SUFFIX,google.ae,google
+HOST-SUFFIX,google.ai,google
 HOST-SUFFIX,google.al,google
 HOST-SUFFIX,google.am,google
 HOST-SUFFIX,google.as,google

@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/cn.list
 # Policy: cn
-# Total: 108677
+# Total: 108692
 
 HOST-SUFFIX,0.zone,cn
 HOST-SUFFIX,00.net,cn
@@ -10620,6 +10620,10 @@ HOST-SUFFIX,allptt.com,cn
 HOST-SUFFIX,allrace.com,cn
 HOST-SUFFIX,allred.vip,cn
 HOST-SUFFIX,allsafeip.com,cn
+HOST-SUFFIX,allsaints.group,cn
+HOST-SUFFIX,allsaints.site,cn
+HOST-SUFFIX,allsaints.tv,cn
+HOST-SUFFIX,allsaintsm.com,cn
 HOST-SUFFIX,allsaintsmusic.com,cn
 HOST-SUFFIX,allschool.com,cn
 HOST-SUFFIX,allschoolcdn.com,cn
@@ -11874,6 +11878,9 @@ HOST-SUFFIX,aso100.com,cn
 HOST-SUFFIX,aso114.com,cn
 HOST-SUFFIX,aso120.com,cn
 HOST-SUFFIX,asoasm.com,cn
+HOST-SUFFIX,asofme.com,cn
+HOST-SUFFIX,asofone.com,cn
+HOST-SUFFIX,asofone.xyz,cn
 HOST-SUFFIX,asosde.com,cn
 HOST-SUFFIX,asosoaiid.com,cn
 HOST-SUFFIX,asp168.com,cn
@@ -12754,6 +12761,7 @@ HOST-SUFFIX,baiduwebgame.com,cn
 HOST-SUFFIX,baiduxiaodai.com,cn
 HOST-SUFFIX,baiduxiaoshuo.com,cn
 HOST-SUFFIX,baiduyangguang.org,cn
+HOST-SUFFIX,baiduyijian.com,cn
 HOST-SUFFIX,baiduyun.com,cn
 HOST-SUFFIX,baiduyun.wiki,cn
 HOST-SUFFIX,baiduyuncdn.com,cn
@@ -18136,6 +18144,7 @@ HOST-SUFFIX,cddq120.com,cn
 HOST-SUFFIX,cddscj.com,cn
 HOST-SUFFIX,cddsgk.com,cn
 HOST-SUFFIX,cddwlkj.com,cn
+HOST-SUFFIX,cddyjy.com,cn
 HOST-SUFFIX,cdeaa.com,cn
 HOST-SUFFIX,cdedu.com,cn
 HOST-SUFFIX,cdeledu.com,cn
@@ -18871,6 +18880,7 @@ HOST-SUFFIX,cgreentown.com,cn
 HOST-SUFFIX,cgris.net,cn
 HOST-SUFFIX,cgrpark.com,cn
 HOST-SUFFIX,cgrzzl.com,cn
+HOST-SUFFIX,cgsan.com,cn
 HOST-SUFFIX,cgsec.com,cn
 HOST-SUFFIX,cgsfusion.com,cn
 HOST-SUFFIX,cgsoft.net,cn
@@ -25314,6 +25324,7 @@ HOST-SUFFIX,cyrx.com,cn
 HOST-SUFFIX,cys.world,cn
 HOST-SUFFIX,cysq.com,cn
 HOST-SUFFIX,cystool.com,cn
+HOST-SUFFIX,cysuo.com,cn
 HOST-SUFFIX,cyswkj.com,cn
 HOST-SUFFIX,cyswxa.com,cn
 HOST-SUFFIX,cysy-cn.com,cn
@@ -28489,6 +28500,7 @@ HOST-SUFFIX,doubaninfo.com,cn
 HOST-SUFFIX,doubanio.com,cn
 HOST-SUFFIX,doubao-dev.com,cn
 HOST-SUFFIX,doubao.com,cn
+HOST-SUFFIX,doubao.link,cn
 HOST-SUFFIX,doubaoapps.com,cn
 HOST-SUFFIX,doubaocdn.com,cn
 HOST-SUFFIX,doubaozhidao.com,cn
@@ -55312,6 +55324,7 @@ HOST-SUFFIX,kdcloud.com,cn
 HOST-SUFFIX,kdclub.net,cn
 HOST-SUFFIX,kdcnu.com,cn
 HOST-SUFFIX,kdf.ink,cn
+HOST-SUFFIX,kdgalaxy.com,cn
 HOST-SUFFIX,kdgcsoft.com,cn
 HOST-SUFFIX,kdhaf.com,cn
 HOST-SUFFIX,kdhj-edu.net,cn
@@ -71928,6 +71941,7 @@ HOST-SUFFIX,qianwa.com,cn
 HOST-SUFFIX,qianwanku.com,cn
 HOST-SUFFIX,qianwen.com,cn
 HOST-SUFFIX,qianwenai.com,cn
+HOST-SUFFIX,qianwenaiapi.com,cn
 HOST-SUFFIX,qianxiangbank.com,cn
 HOST-SUFFIX,qianxibj.net,cn
 HOST-SUFFIX,qianximiye.com,cn
@@ -85362,6 +85376,7 @@ HOST-SUFFIX,tencentcloudga030.net,cn
 HOST-SUFFIX,tencentcloudipv6.com,cn
 HOST-SUFFIX,tencentcloudlab.com,cn
 HOST-SUFFIX,tencentcloudlive.com,cn
+HOST-SUFFIX,tencentcloudmaas.com,cn
 HOST-SUFFIX,tencentcloudmarket.com,cn
 HOST-SUFFIX,tencentcloudmq.com,cn
 HOST-SUFFIX,tencentcloudns.com,cn

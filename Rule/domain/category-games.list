@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-games.list
 # Policy: category-games
-# Total: 1216
+# Total: 1217
 
 HOST-SUFFIX,100classicbooks.com,category-games
 HOST-SUFFIX,123u.com,category-games
@@ -910,6 +910,7 @@ HOST-SUFFIX,starcraft.com,category-games
 HOST-SUFFIX,starcraft2.com,category-games
 HOST-SUFFIX,starfox.com,category-games
 HOST-SUFFIX,stargazer-games.com,category-games
+HOST-SUFFIX,starrails.com,category-games
 HOST-SUFFIX,starwarsbattlefront.com,category-games
 HOST-SUFFIX,starwarsbattlefront2.com,category-games
 HOST-SUFFIX,starwarsfallenorder.com,category-games
