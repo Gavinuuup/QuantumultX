@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/Gavinuuup/Mihomo/main/rules/domain/Proxy.list
 # Policy: Proxy
-# Total: 27012
+# Total: 27019
 
 HOST-SUFFIX,000webhost.com,Proxy
 HOST-SUFFIX,01.org,Proxy
@@ -966,6 +966,7 @@ HOST-SUFFIX,adsadvisor.io,Proxy
 HOST-SUFFIX,adsapp.dahlmessenger.com,Proxy
 HOST-SUFFIX,adsapp.stage.telega.info,Proxy
 HOST-SUFFIX,adsapp.telega.info,Proxy
+HOST-SUFFIX,adsbygoogle.com,Proxy
 HOST-SUFFIX,adsdk.yandex.ru,Proxy
 HOST-SUFFIX,adsense.com,Proxy
 HOST-SUFFIX,adsensecustomsearchads.com,Proxy
@@ -4076,6 +4077,7 @@ HOST-SUFFIX,blurams.app,Proxy
 HOST-SUFFIX,blurams.com,Proxy
 HOST-SUFFIX,blylq.buzz,Proxy
 HOST-SUFFIX,blz-contentstack.com,Proxy
+HOST-SUFFIX,blzstatic.com,Proxy
 HOST-SUFFIX,bm-bank.ru,Proxy
 HOST-SUFFIX,bmdru.com,Proxy
 HOST-SUFFIX,bmi.ir,Proxy
@@ -17399,6 +17401,7 @@ HOST-SUFFIX,nudekenya.com,Proxy
 HOST-SUFFIX,nudelive.com,Proxy
 HOST-SUFFIX,nudematurewomenpics.com,Proxy
 HOST-SUFFIX,nudemilfporn.com,Proxy
+HOST-SUFFIX,nudeov.com,Proxy
 HOST-SUFFIX,nudes7.com,Proxy
 HOST-SUFFIX,nudespree.com,Proxy
 HOST-SUFFIX,nudeteen.org,Proxy
@@ -19346,6 +19349,7 @@ HOST-SUFFIX,prostoporno.net,Proxy
 HOST-SUFFIX,prostores.com,Proxy
 HOST-SUFFIX,prostudiobeatscybersale.com,Proxy
 HOST-SUFFIX,prothots.com,Proxy
+HOST-SUFFIX,protobuf.dev,Proxy
 HOST-SUFFIX,proton.me,Proxy
 HOST-SUFFIX,protondb.com,Proxy
 HOST-SUFFIX,protonmail.ch,Proxy
@@ -20572,6 +20576,7 @@ HOST-SUFFIX,screenwisetrends.com,Proxy
 HOST-SUFFIX,screenwisetrendspanel.com,Proxy
 HOST-SUFFIX,screw-my-wife.com,Proxy
 HOST-SUFFIX,scribd.com,Proxy
+HOST-SUFFIX,scriptcat.org,Proxy
 HOST-SUFFIX,scripts-for-ucoz.ru,Proxy
 HOST-SUFFIX,scriptspot.com,Proxy
 HOST-SUFFIX,scrolller.com,Proxy
@@ -23272,6 +23277,7 @@ HOST-SUFFIX,tsumino.com,Proxy
 HOST-SUFFIX,tsundora.com,Proxy
 HOST-SUFFIX,tsuradou.noonvob.com,Proxy
 HOST-SUFFIX,tsyum.com,Proxy
+HOST-SUFFIX,tt.ru,Proxy
 HOST-SUFFIX,tt1069.com,Proxy
 HOST-SUFFIX,ttcdn-us.com,Proxy
 HOST-SUFFIX,ttl.com.tw,Proxy
@@ -25376,6 +25382,7 @@ HOST-SUFFIX,wordpress.org,Proxy
 HOST-SUFFIX,wordpress.tv,Proxy
 HOST-SUFFIX,work2icu.org,Proxy
 HOST-SUFFIX,workatruna.com,Proxy
+HOST-SUFFIX,workbuddy.ai,Proxy
 HOST-SUFFIX,workerempowerment.org,Proxy
 HOST-SUFFIX,workers.dev,Proxy
 HOST-SUFFIX,workplace.com,Proxy

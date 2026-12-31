@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-games.list
 # Policy: category-games
-# Total: 1217
+# Total: 1218
 
 HOST-SUFFIX,100classicbooks.com,category-games
 HOST-SUFFIX,123u.com,category-games
@@ -145,6 +145,7 @@ HOST-SUFFIX,blzddist1-a.akamaihd.net,category-games
 HOST-SUFFIX,blzddistkr1-a.akamaihd.net,category-games
 HOST-SUFFIX,blzmedia-a.akamaihd.net,category-games
 HOST-SUFFIX,blznav.akamaized.net,category-games
+HOST-SUFFIX,blzstatic.com,category-games
 HOST-SUFFIX,bnetcmsus-a.akamaihd.net,category-games
 HOST-SUFFIX,bnetproduct-a.akamaihd.net,category-games
 HOST-SUFFIX,bnetshopus.akamaized.net,category-games
