@@ -1,6 +1,6 @@
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-games.list
 # Policy: category-games
-# Total: 1218
+# Total: 1220
 
 HOST-SUFFIX,100classicbooks.com,category-games
 HOST-SUFFIX,123u.com,category-games
@@ -421,6 +421,7 @@ HOST-SUFFIX,humblebundle.com,category-games
 HOST-SUFFIX,hutpromos.com,category-games
 HOST-SUFFIX,hycdn.cn,category-games
 HOST-SUFFIX,hycdn.com,category-games
+HOST-SUFFIX,hyhudong.com,category-games
 HOST-SUFFIX,hypergryph.cn,category-games
 HOST-SUFFIX,hypergryph.com,category-games
 HOST-SUFFIX,hypergryph.com.cn,category-games
@@ -531,6 +532,7 @@ HOST-SUFFIX,mail4399.com,category-games
 HOST-SUFFIX,maimai.wahlap.com,category-games
 HOST-SUFFIX,maindown4399.com,category-games
 HOST-SUFFIX,makearmanotwar.com,category-games
+HOST-SUFFIX,manjuu.com,category-games
 HOST-SUFFIX,marioandluigidreamteam.com,category-games
 HOST-SUFFIX,mariobroswii.com,category-games
 HOST-SUFFIX,mariokart.cn,category-games
